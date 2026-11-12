@@ -408,6 +408,13 @@
     <string name="lesson_thai_missing">Den här delen har ingen förklaring på thailändska. Läs den på ditt studiespråk.</string>
     <string name="vocabulary_meaning_thai">Betydelse på thailändska</string>
     <string name="vocabulary_thai">Thailändska: %1$s</string>
+    <string name="language_estonian">eesti · estniska</string>
+    <string name="explanation_also_estonian">Även på estniska</string>
+    <string name="explanation_estonian_title">Förklaring på estniska</string>
+    <string name="explanation_missing_estonian">Den här frågan har ingen förklaring på estniska. Läs förklaringen på ditt studiespråk.</string>
+    <string name="lesson_estonian_missing">Den här delen har ingen förklaring på estniska. Läs den på ditt studiespråk.</string>
+    <string name="vocabulary_meaning_estonian">Betydelse på estniska</string>
+    <string name="vocabulary_estonian">Estniska: %1$s</string>
     <string name="onboarding_language_title">Välj språk</string>
     <string name="onboarding_language_note">Menyer och anvisningar visas på det här språket. Du kan ändra det senare i inställningarna.</string>
     <string name="onboarding_study_title">Provet är på finska eller svenska</string>
@@ -462,4 +469,8 @@
     <string name="recap_tile_streak">Svit</string>
     <string name="recap_week">Den här veckan</string>
     <string name="home_path">Ämnesstigen</string>
+    <string name="test_info_title">Om medborgarskapsprovet</string>
+    <string name="test_info_body">Enligt Migrationsverket (kontrollerat 10.11.2026):\n• Provet gäller 18–64-åringar som ansöker om medborgarskap 1.3.2027 eller senare.\n• Provet görs elektroniskt vid ett provtillfälle på finska eller svenska. Det består av flervalsfrågor och är avgiftsbelagt.\n• Frågorna bygger på Migrationsverkets studiematerial, som publiceras vid årsskiftet 2026/2027.\n• Även en finsk- eller svenskspråkig studentexamen eller högskoleexamen som avlagts i Finland uppfyller villkoret.\nKontrollera aktuell information hos Migrationsverket. Den här appen är inte officiell.</string>
+    <string name="test_info_link">Migrationsverkets sida (på finska)</string>
+    <string name="test_info_url">https://migri.fi/ukk-suomen-kansalaisuus</string>
 </resources>

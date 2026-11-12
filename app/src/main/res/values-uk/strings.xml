@@ -430,6 +430,13 @@
     <string name="lesson_thai_missing">Цей розділ не має пояснення тайською. Прочитайте його мовою навчання.</string>
     <string name="vocabulary_meaning_thai">Значення тайською</string>
     <string name="vocabulary_thai">Тайська: %1$s</string>
+    <string name="language_estonian">eesti · естонська</string>
+    <string name="explanation_also_estonian">Також естонською</string>
+    <string name="explanation_estonian_title">Пояснення естонською</string>
+    <string name="explanation_missing_estonian">Це питання не має пояснення естонською. Прочитайте пояснення мовою навчання.</string>
+    <string name="lesson_estonian_missing">Цей розділ не має пояснення естонською. Прочитайте його мовою навчання.</string>
+    <string name="vocabulary_meaning_estonian">Значення естонською</string>
+    <string name="vocabulary_estonian">Естонська: %1$s</string>
     <string name="onboarding_language_title">Виберіть мову</string>
     <string name="onboarding_language_note">Меню й підказки будуть цією мовою. Її можна змінити пізніше в налаштуваннях.</string>
     <string name="onboarding_study_title">Іспит — фінською або шведською</string>
@@ -486,4 +493,8 @@
     <string name="recap_tile_streak">Серія</string>
     <string name="recap_week">Цей тиждень</string>
     <string name="home_path">Шлях за темами</string>
+    <string name="test_info_title">Про тест на громадянство</string>
+    <string name="test_info_body">За даними Міграційної служби Фінляндії (перевірено 10.11.2026):\n• Тест обов\'язковий для людей віком 18–64 роки, які подають заяву на громадянство 1.3.2027 або пізніше.\n• Тест складають в електронному вигляді на екзаменаційній сесії фінською або шведською мовою. Він містить питання з вибором відповіді й є платним.\n• Питання ґрунтуються на навчальних матеріалах Міграційної служби, які опублікують на межі 2026/2027 років.\n• Вимогу також виконує атестат про закінчення гімназії (ylioppilastutkinto) або диплом вишу, здобуті у Фінляндії фінською чи шведською мовою.\nПеревіряйте актуальну інформацію в Міграційній службі. Цей застосунок не є офіційним.</string>
+    <string name="test_info_link">Сторінка Міграційної служби</string>
+    <string name="test_info_url">https://migri.fi/en/faq-finnish-citizenship</string>
 </resources>

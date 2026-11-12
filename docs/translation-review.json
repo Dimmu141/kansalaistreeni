@@ -10041,6 +10041,1363 @@
         "translationSha": "6fa8d89268a0a74c0a3f2e6ec91c2c0159934aacccb0c58c93ebd13fb06cdc6a",
         "status": "MACHINE_DRAFT"
       }
+    },
+    "et": {
+      "demo-parliament": {
+        "sourceSha": "ed713087e3a54827fd97041ef4355e57f40ef0e20d9e44d983a244ae3133b394",
+        "translationSha": "ffb2111251c253b4cfc781cddcd673bf0be5071e488fa644a6fe21bb7ae252c8",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-courts": {
+        "sourceSha": "947b0ac4aa373a1dba44d29e3876a125f994e4a06a0b192776389c5f844865a1",
+        "translationSha": "e011ca8e6303899c0182221bb26d48ac43ed3a01db6ee301a2a4af09855220b9",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-executive-power": {
+        "sourceSha": "b2e3269dc6240d4eacfeafcd0b1575328e1ba14b0fd7c3dd39cfb9a46fab3b77",
+        "translationSha": "66f69a7f08d8674f50c6da7225dcbe2f7f3a04835f0fd38643a2043885864bd3",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-members": {
+        "sourceSha": "1b0202cc2e3ae183ffc9219ee10d75d28d6e1d9b6f9744b85bb0b0460391c3b3",
+        "translationSha": "c17b46688bd6209b903ef2dfbc1ef8c26e495ca3ece762a950d2b13894d6109e",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-term": {
+        "sourceSha": "fda4f613913f49d767b38b206b64fc1fa649f458c339eaa0e8b58c34dcbffb6c",
+        "translationSha": "393fd604ebaa8596c0e1390ee6804b3005e0b4fa338caeeebc7bd8b9aa4674a1",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-state-budget": {
+        "sourceSha": "fdf6c990b6e5da4f7434903a63d1087dc34180963ba3ae744795844306d4c3b8",
+        "translationSha": "7289706049d87f68772e09ed81df55bf65bc0eceee29d1bb7e9e49deff6f198f",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-voting": {
+        "sourceSha": "cd1dc062d72a43d145333abd1569f13f7e60ef6b98c3ca981851abe185a7b409",
+        "translationSha": "b6090017938563da4ba86a323f59e94c5afcfa2fdc67d0bdb2fcf12b6cd170b3",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-municipal-vote": {
+        "sourceSha": "994676c8ef1d1632062b554f2efc65c53381232bccc4decf2b39682e104c7177",
+        "translationSha": "269ea4b585bd74a543d3cb8aa9a86dd8f43e21613262c0af365c5fd7b0d5b321",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-county-vote": {
+        "sourceSha": "434a0851c51e4d7f02f6b170274c11d162925e183c5e61f896fa387abe9c9023",
+        "translationSha": "e65ed72e2e4aa8c62ea9ded80ab94a6ec0c99df6cc42194699560e0798d0d20b",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-eu-vote": {
+        "sourceSha": "c8fd8fc19801239965fe442156f67ea9d9cd91f924179830b7467e24a345843e",
+        "translationSha": "b18ae1a36401bcfd477172a286f5ee905b7f06a636cc241d32d4fbb59ac96483",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-president-term": {
+        "sourceSha": "cfddb2535c11bc90ba37c76b95d7485fa510c9627508f2be27f36f7a4e25739c",
+        "translationSha": "1875f2c4d3eb994116e5831345120d50ec8f2d506b98ca21a5354f1d9e8377bd",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-president-limit": {
+        "sourceSha": "63c22f54b5aa56dc8424ec8ef408313489c3fd6437f6c513d940918a7bf5c4fb",
+        "translationSha": "7c7c747593a28ab607fc573a1cacfb5bc192db2d8741813420b4bb98023172fa",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-foreign-policy": {
+        "sourceSha": "3a1dffea0ed4f3e87aadaebfcddddcca6b00931d922144efdcd2195833c49e2a",
+        "translationSha": "97f4a73d7ef1d17383330e97c521f1c59e9cfbf43592e4fe83b1a36aa5597ca9",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-commander": {
+        "sourceSha": "e52c94073e30c82057d9bd35c028598f16c74416ffce54a59356c02aab809592",
+        "translationSha": "798bbc6b136f65ec6b213ddd2938d211591ad9b3bd3de256f149b072ebf63931",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-second-round": {
+        "sourceSha": "4582acb16b0c70e1972fcf3ef4f04d9eccc7886bb1c2f6e1d233374aff571ead",
+        "translationSha": "3365cbe56076763f63156b2f369b0177f8bd5e50f06da297a1bed165f6a300e0",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-president-office": {
+        "sourceSha": "3cb7a58bb4b5731636fc55faed8d00f9a40d9219f070b496808d26de739fe68b",
+        "translationSha": "318e4ada628e053345413ecd63abc29364141e9690593bbdf13a97d754bcf4be",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-prime-minister": {
+        "sourceSha": "14b2221282720b3b404e5a63c351ce4fd3408ea13e6bcfd5d86c06226e3eb7f4",
+        "translationSha": "e4635395a26bb9d1838fb07a1507d4a14ae633364023434d36e26f5c13f8d567",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-confidence": {
+        "sourceSha": "28b860b7c1d740947f57d91e7367d52c60772653da6c02d2ee3097aa3f679cd3",
+        "translationSha": "38b0da752f8314dcd78b0a7e0f1ed6cfc5a2ddcf05506377bb53ef0ed44c380d",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-ministers": {
+        "sourceSha": "4d9f177557ff60f22ba2033ed7abc7f932dd5d518627fd47357e108212b4cf39",
+        "translationSha": "f5367380da31b943bc4a4ffb822a7765d29a4d3a66a356ae37776ab7b37505c0",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-municipal-council": {
+        "sourceSha": "86cb0d549f18f798aa7c9057bf45b9402fded98d015e9aef8cb78c713da3023a",
+        "translationSha": "dad3042e1d844d03fa2603fb3dc97c234b3834b78c5c94fae8a615b028397772",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-wellbeing-county": {
+        "sourceSha": "7f0ce6695aa8a343fe690e679aba0bd5ed8f85f67dbe90116255d30e5a7ac724",
+        "translationSha": "dd0838280d18d51427d724498a13b2e48ca419a0dc5621d3cda503997cde50f7",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-county-exceptions": {
+        "sourceSha": "18e1bb6173dcc9b426538cf223f84a2660a155818a3416f3a58381d9c97c13d7",
+        "translationSha": "a33135a38c014083341f69d147b753f444348ee22357d7fa160916020a2a0156",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-citizens-initiative": {
+        "sourceSha": "1467da9d616d56a1aa072d63c6e77286070f072db2d7ec36b0f2ed628bf022d8",
+        "translationSha": "6bf97d4be79a354efabba3a7c8643cff0fd81c2db378c1061b1048a064ba3514",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-initiative-law": {
+        "sourceSha": "55359c6f4a6308b455b0b78725022392eac08050bceb3b8e7b0a365dde162fe0",
+        "translationSha": "04704f76e52c2f0171084f6677d604834e5806d7215c6ed4403439c6f82742e6",
+        "status": "MACHINE_DRAFT"
+      },
+      "dem-right-to-participate": {
+        "sourceSha": "a68ba309ddebaf882b0327b1556169f8d65c9b75e6059bc3eae7dc091b119bec",
+        "translationSha": "4ca67b222f2a255b49b5606351f8d93b0a0d74c307ff1bac5e0cb04b381a2b4f",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-everyone": {
+        "sourceSha": "0ad8015f16280f5c42204e55c29b3bcaaa504f7970d9ea9fe3562f98917c4267",
+        "translationSha": "180010f68a25fc0d96db972a3521d01417d6e6653f7bd78459054951151d29c3",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-public-duty": {
+        "sourceSha": "d2c8fc5b77e4b66122f853140952045ba2d259c101ebcf121bcff3283a2fd29e",
+        "translationSha": "b3e7d26b883f70ae42ef0343365ad88d9326d4e76638ba12d677d2a8d1e8e70b",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-death-penalty": {
+        "sourceSha": "5d42eef7df6cb381f5fbd3b1a8cc38f597e76d2edc49f5dded68cc1c7613f51d",
+        "translationSha": "6b42b94ae948109a23d5409cc5d37021447abea614938acad1e46a1102725006",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-expression": {
+        "sourceSha": "3a51f52a03a4f4412a152f0a034e825583dc0a29d82757958458847ebcc16d1c",
+        "translationSha": "ea6ca62d267d4585d43c7cf1047e8a90081d0f5e441b3e2212484f580c58af05",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-no-censorship": {
+        "sourceSha": "4675c0afb3d2a1ec902b78d9bad49b60f3610db174e0b3e29f0fc5c6603ebf8a",
+        "translationSha": "dddf61b9089d28512490482ebe653badd439aab4c8fd649c47218bfc9b29fe70",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-public-documents": {
+        "sourceSha": "70d8e61590c6e87c35612598870d6da7b7431909fd93c686378ee7132c732984",
+        "translationSha": "b2e64356410d07c1e670e0a58508a1da3ee0afd690ed721c86a9c0bbd8fab5bc",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-religion": {
+        "sourceSha": "21cd4cc79d06530d3fd7f81353073fbc0ed0de5b4bc52eb44f5866636aefa348",
+        "translationSha": "3de181d42d03402b9a839d60e6d90ea9c51d702eeb01b81676799ed4eb8283a3",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-conscience": {
+        "sourceSha": "c70d7a19ab25d18a90f2d378eac51d26e8efa8b2129ebc54ae798dbe41d6bff8",
+        "translationSha": "7df00a2890fdecfff65f414391352e6c2b8e3c4d8f19381ec095113959a1f463",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-child-religion": {
+        "sourceSha": "003f9ba198bd317976013194aade40bee9819bff07aef52cfd8a661abc5d0832",
+        "translationSha": "0e8c25041a19e736bcd1f806af196861bc238a894732baa05eeb3d7f0884a9ea",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-assembly": {
+        "sourceSha": "e8d7b970ab9e2c8e484b6d4367f3634f3f83cd0fd3cac4be24fea2ef1b2034e9",
+        "translationSha": "774f74ea7fec0e124058d0d831c78edf4c15ac551a1b1341a387fa56ac2de8d7",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-association": {
+        "sourceSha": "9ee9c04f64ab19d9c45933033966701b633eee3df24ebf398b9417de42d48d26",
+        "translationSha": "da5f2df8d8ed87447668134f6b611ed0588d4f178a1fcb306576870784524e0a",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-trade-union": {
+        "sourceSha": "51e4018ac283ae04ca90ab37d0dce8e34204c8dfdd99f6fdb516bc69d88a1afe",
+        "translationSha": "c32ddaa6257b77bc23211d0ffcaab78eb1524334cb1e6998d29d14adfc040241",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-association-permit": {
+        "sourceSha": "3401d1a6daca699446d3796a86f36b0c8977673d29bd85642244602971cc6461",
+        "translationSha": "16a701c85f0e83e648cbafe6ae84878335372143687f2924cea9f6d99b603cff",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-privacy": {
+        "sourceSha": "12a7132a324a8e63ea6291e2d1d1ef8a1d8c61ee499116f26dccb4880a0264bd",
+        "translationSha": "5e55c565d59c6ac2049330c77c00bb9e72400b81cc2de98c571335aee1f6a3fa",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-message-secrecy": {
+        "sourceSha": "54648700b0a131a8574d018a0c2a0c424482b82067f9660db2bdaf254ab540dc",
+        "translationSha": "c63fc69d754567addeb53c4472efc5eeae202734b9bd00839ea1e5bfd001be4e",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-protected": {
+        "sourceSha": "a601c294075bce8a1723ba0e95f8af23b05728393c2b392bce27e9f58343b6fe",
+        "translationSha": "6e1298c027d88c136f4ef69b803ad1e97a436b82892eefd4b1e9857f2a585e19",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-basic-education": {
+        "sourceSha": "a396686543c7d10b4fa6717bfb73842f5671a4d273d7b9ab62a4ccb46eaf21c8",
+        "translationSha": "23ca83c8ef0b5856d578ebee83ed2373133a1b608f8083460f150413f54bade0",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-own-language": {
+        "sourceSha": "bcd097741c202321fe4bd4dd1c54e972fec952adf811e553a5b8e14b7b284772",
+        "translationSha": "86e47b219553a3a07500336de26d1e5a462dbfc036779b117a07c1f58f8c7366",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-academic-freedom": {
+        "sourceSha": "a1f8e1666f8ca104cbca21013fbc24fe33ba6d1c4d6d784b338a2298613725b3",
+        "translationSha": "9995626eaef295dfeea88535a2c63712bc56034e92699738d7ec671827994745",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-due-process": {
+        "sourceSha": "b6e806263e51d2320ba8f41ee926b2ddab9c8ac7a2a82d24cfc6c689cc8c65d4",
+        "translationSha": "b1d9a27a57885a0a926455f8f8143c03e4c1d7b064e559f33c776202864a0349",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-ombudsman": {
+        "sourceSha": "edbd706a6b86eb89588013113b95d0336f7c78fde10d9052a7dd84ed11fbde79",
+        "translationSha": "cfc249f5f94cef9f00f0d3e74b64433b4bb1b2861eabe5b80d73fa1c6dd7cdc9",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-no-retroactive-crime": {
+        "sourceSha": "2e461aac358171421360aea71827c698370e462ea1402d64b12d460135743d34",
+        "translationSha": "e5565fc606735afb5da2ec61e32474473bb3e4e8ddd4ead8161bfd55b7099d22",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-no-hitting-children": {
+        "sourceSha": "2928178735e5e2b7a5a6d4af58e50f0da48231f1f9344887844caa00d4c8f916",
+        "translationSha": "295317a5f57d70ff786e6cb307e68aceec7e6598ee41870700dc0ac1da4c3727",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-child-age": {
+        "sourceSha": "f0bb9fe2bd9027abb81a041c763007fef84b39f186c0f8449e1760e4201e1eff",
+        "translationSha": "891968ac7f1d4ddbb67e540c379b195c2eacba338244f172d5a015cedeb68f30",
+        "status": "MACHINE_DRAFT"
+      },
+      "rights-child-opinion": {
+        "sourceSha": "817a2effa2fbcfc8b52420ebcc068217f82dd526a03153967adfbf9cc7d3dd74",
+        "translationSha": "c806513c1352ebf956b079acba185ab3875cd3b319a733039e87aa709193ccc9",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-equality": {
+        "sourceSha": "dd30b4b6ef1ba638d5527ca160b6ac5fd4f22821544a8eae4f1bbc220b0a7c09",
+        "translationSha": "d91e0c67bdbdd3576a2b1e852e6487e721798e7ecf259e60118cc2cf32e0bb51",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-before-law": {
+        "sourceSha": "14411ad755689fb9d8c2be92f9d2d9d353d151a2756043b95eb5b961788d8be3",
+        "translationSha": "2c3cb1ce46117b65ad6356bde2fb5ae2b600e227b0f6396eb515bb16eb7d17f5",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-acceptable-reason": {
+        "sourceSha": "073b6ce703457a5dba52a61eab37d4f8b94960e0213f137d6e07d6eaead8782c",
+        "translationSha": "8a37d075710c33fccd3fa66a5bb413713ab56e7217971efaf2bd0730d3d8a4f7",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-grounds": {
+        "sourceSha": "5e41016a659be3cabcd8ead4196701d98cbfd36675d6b9525f07b04eaea63a88",
+        "translationSha": "3dd9a22a0a54b06b8b8c7a390b6c77d98174b36a61226c23e6dea925cd453c65",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-landlord-citizenship": {
+        "sourceSha": "ee702ffae1133ae4c034517e88b74890aa7ada14deea69394e2301f1e832eea6",
+        "translationSha": "66b3ef166278f66ea7241c3bad58d04d60761f1df9771ebdf7f36d01b7a75cac",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-language-demand": {
+        "sourceSha": "ea792498faf317eeca97e5fb4214aa552f651b0e755db5ebeaa98c7553908311",
+        "translationSha": "fdc44456051b5bcddfa5940f3b8e5858e47ef5a570ec87de717e2e99ea140c4b",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-sexual-orientation": {
+        "sourceSha": "2e95b1d82bd2633b59839324f0b971bc9adcb7efa44aa0cb2cd9a8f3774475ca",
+        "translationSha": "b5e66e0ce2b33d0b9a7d63a162305338fb10fb8077c7aa1805a63d0eccd06096",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-best-applicant": {
+        "sourceSha": "e80bc52793415ae7094d3c371ae4c2579f306ef6184300359cea4b921d3e558b",
+        "translationSha": "e10128666db5c122add5a32e7039f9fce2c047135981419b54df0f6b8c48331c",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-religion-hiring": {
+        "sourceSha": "394650367d459f4514cf4ce23112df6fec68ca30afc9e28ec241fd89eb574a7a",
+        "translationSha": "5b36440e7c63e98f5879dbf193c111a68176f5c1d452b7992730c10c62951efa",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-pregnancy": {
+        "sourceSha": "72c7a514fd71d2c20490a381974375c4ab0916ee553db936464396099e18a8b2",
+        "translationSha": "5fd1a302546cc6a385e764e2753650447432690e257b168f0454071325da1410",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-work-crime": {
+        "sourceSha": "145141336eb538c8c249550a9029bdbf79a53350fa07dedd1036bb8097ed9897",
+        "translationSha": "b5d77f8aed809e5ef7207400fd73fc31c65a2e654970a73b53587825d33216ba",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-work-language": {
+        "sourceSha": "96778ba1e7b84b5ad8b5e6c8a08b3636048ad54ebb67e16a277a5dbbe3c7433f",
+        "translationSha": "31c4ef90433c0ecfe190de9e897b8470bf05e50237ffa06a6bee7ec2bfa53ed0",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-equality-act": {
+        "sourceSha": "5567ac4b50f2a01353449a15fc82b5ea1e7f73578325bd2f7782624e070501a5",
+        "translationSha": "ed4f491e3df16b50086a5442989f4eaea9827a7c43d03ccc381ecc27007e5d44",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-equal-pay": {
+        "sourceSha": "21b10a7d1841e2d2a423944648ca859eaed26c420c5b9c1100b9d3c3ebecdbcb",
+        "translationSha": "039177f2829eea4bc5081c7268848f68ac480184d52cf2ff51b0f76e3d896553",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-act-year": {
+        "sourceSha": "522667fe47a8811c74496c0c42ac881f665cde5fd16c95cd6a0c5694877b0832",
+        "translationSha": "15b8f3cf7897e1df1158d565765ba5d7d7b353c81d81258417492b57f0fb7dc3",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-marriage-age": {
+        "sourceSha": "098eb33a2b15dc753add609b276b204c3a1b96cf21c8314a3bc39395112dcd69",
+        "translationSha": "26f4ffc51d0c8db9af539750606be6d052d573166c3fa111eccd1161dea14ef8",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-forced-marriage": {
+        "sourceSha": "b94d401d6aa746361df3ec6687980768babb0c1dfb371e6dafc5f219bb75d03e",
+        "translationSha": "bb0f825064f8672917211b4fd05f4f34abfb23ac657e98d13530b8c46be52797",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-same-sex-marriage": {
+        "sourceSha": "980d0532de075a027c0398d4c226835ec7863d5053f98988ac1cfa83dcf4ec7b",
+        "translationSha": "bf1f3c2e1226de77924d20bc0d2e1310cc756844a66ad5ce98a6a1ee5d5456cd",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-spouses-work": {
+        "sourceSha": "21383d8f91dfef3c5f48dd2f44372721e4db4411c7c3d9563f99241e7ca107aa",
+        "translationSha": "3e1c0987ed6d297451c41dbcc0dd46c32ee6ed41c02058753a2bcb2f107bb432",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-ombudsman-contact": {
+        "sourceSha": "4893e8382d1205316413296bcc571fb846fa0d9b145ff3aa4fe0ea1e0fd18e44",
+        "translationSha": "925109331f10399b9baf0d1ab4d5ed2255f8e66f8bb7fa56b60612049bff4fde",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-ombudsman-free": {
+        "sourceSha": "194a32f2fcf126c1a308bf1cc37c75a680447791430ca3f70a91f2002694a1c1",
+        "translationSha": "f643798644cf054758b6c60df8458b20690e0f5bf977a3dcf944077133c64e7d",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-gender-ombudsman": {
+        "sourceSha": "c9d10686a2b66b78f9a3b6828ca0b8ed948d838b8859127283db57a1a380cbc9",
+        "translationSha": "e5838fccdab3890f39f364c0bfabbc13422dc0502a20080cc72d19c67d077dbc",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-disabled-rights": {
+        "sourceSha": "226aa6ed1b7eadc0eed153ec5ce5d67c3fa72cc9cbabdd7f8ba3118c57dff506",
+        "translationSha": "043967c05a761b4334f28b2d40807fa872ae73d2f2fb3e22cdb529340e121c8c",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-accommodation": {
+        "sourceSha": "a9cd3e76c2d9f427ac02a9d48ecb49ca5e999601cd2fee20a7edcc574ee71d3f",
+        "translationSha": "ba64908e4b98775c92ee353bfa092ac40fc30b9bf75aac87e43686d77fc086b3",
+        "status": "MACHINE_DRAFT"
+      },
+      "eq-disability-services": {
+        "sourceSha": "1877b2900e9af3aa8ddd88f327d43679a5ba762aa9f0cff2b87683111ef737a0",
+        "translationSha": "c79124d0237ee121c807d987dacd8e2565fb33c795d000fd5450cf4ff5152adf",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-follow-law": {
+        "sourceSha": "a2a24b9e1eba5a8e7257ee57de990f1e291d9f0205ca62452d50a8cb109238f8",
+        "translationSha": "302ce776ad9a81aee65041eba86face6f41eb6eb3ce529a4f66c7a5d348f0061",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-duty-to-help": {
+        "sourceSha": "ac3b7bcd86f903c7395a4d32f6e19a8521fb0f127ae6c4b4c9c86589b9128d2a",
+        "translationSha": "7358f89305344866b03bfc1aa4f72c52d0e3332a0e9afb533186a2dfc0392c5f",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-police-tasks": {
+        "sourceSha": "bcb2cbe3ea928a35fd4de2df0847f4d9e04ca88a2b613d22d6b2b6acc9c5846a",
+        "translationSha": "772a07c326b11c42d376f1c8d685efceb5c6804bcd8f094da68ac60ea85e17f4",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-contract": {
+        "sourceSha": "6bb04ace2ad8838b4631c02938f06e6e1a5b5142f38877ab74e7a91aefd550a0",
+        "translationSha": "b9c9637958b638e23337823035922113ddf3c5e6b5026f98c4b15af291af6b62",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-oral-contract": {
+        "sourceSha": "615e0f134f115ff0d06ba8a0ddc26b9df43f73790e580ddc38b336df9c96d544",
+        "translationSha": "6a76226d9d7cfb9c551634767ff3905f5a3d68210660c08683927354f2f8a044",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-no-minimum-wage": {
+        "sourceSha": "b055e22c839d7437ba65b42ffffa55c5adfdc4102589bae33c06b4f6d21de74e",
+        "translationSha": "8a6541b090f986a2dcbdedb854006f0f2e2ff54d5c80d87daba5d3f5d0ef63bd",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-collective-agreement": {
+        "sourceSha": "8b3605806bb98fa6fbc39f594a87ff07b78718c4c2a6fa38198c483b99d9f43e",
+        "translationSha": "5cfa3ba5fa5a2de1351f2cabc5bb275bb3f7d11b9a32e8378f8e456860b6be3d",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-trial-period": {
+        "sourceSha": "e8ed0c4369e323d0c0b1ebad6cc0077e1fd4d289013d2874283113c3cb77a99f",
+        "translationSha": "55ddbe4abd572b9e8fcb0f14928fe6e5bf010a37ccf31d3bc17a10cbfea304cc",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-safety": {
+        "sourceSha": "f1767995455904c2722fd73b45878c31cd7be7a128f601de43945e235d0ff726",
+        "translationSha": "8eb67cbf89daac93d78f4b5daa957208b4bc1d80358e9d8fec1d070f5eb5f7ee",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-protective-equipment": {
+        "sourceSha": "80f2382df5410e1ec9f011f91024da7a2427d54abf303027c95083b9bcb3c44e",
+        "translationSha": "9688990e7030ae0090fba89d6554ad1b35c5367d1dc61dd1d3c31a36a8e2613c",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-orientation": {
+        "sourceSha": "9a8c9846cd09867eafb999e8ae1207b278a7816381bb5f8a1f7fdc01490b3099",
+        "translationSha": "9bdcfabbb12a6d22cc831d990c29eeb9c86d16b2baa1d3c1b7b5b75f12ec0f90",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-tax-card": {
+        "sourceSha": "0d05f69abdc9801837ab9dcb7d7c22b671f07167b327720b29aa0c935b198dff",
+        "translationSha": "110bb4a70f530645eb35dcda22184393b2ece65d94fc3d3373236d54e7a7f15a",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-no-tax-card": {
+        "sourceSha": "1449805fbf598b45809b10887ad8e0c8c333d0c0a1c8f37513ceb2e5601d8b59",
+        "translationSha": "1b0858a80f3d47dd33a3abdf17563fe1711b186bd6ced2892ad9d4ff2872cfe3",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-progressive-tax": {
+        "sourceSha": "9ac7e1c9cedacd77ad4a561fed6a07d2ed60e68bdec1a5eda7c6bb13a06abbda",
+        "translationSha": "1e496e2c9044803aba1b3b0a7de39ab6fdfbf2586dc3974b0a0ff686e495a065",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-tax-use": {
+        "sourceSha": "1107c56aee307e17913a7c238cf2a49854535169b1e09a3a177b1d5a56cb8e9e",
+        "translationSha": "ecdcd26494607d7f080514e0c3b3ff39eb8c4c64bcbe286d9a5127e5953ea46a",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-written-lease": {
+        "sourceSha": "ce59bb4ca51c3f2be25ce6b9b6e64ee741bfd2c789a2a62a3610432f537a8dcb",
+        "translationSha": "3a8c5a30babd051d3388d8716ad94cbabdf0f81700077febc67aeef39d92dcc2",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-deposit": {
+        "sourceSha": "d40652bec280f6c03ac73621f8ce39597e5ad69ef57e10ae8c73d6a0ab2942ea",
+        "translationSha": "516fc08ae352bcc0cc9ab38819a70a6e8b3aeb20fce7b4732119bb7751eef735",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-tenant-notice": {
+        "sourceSha": "0f466db03f85ae6db346e072ea7386cdd343e3a1efeb587f3de5d33eb29b5ec0",
+        "translationSha": "15c5d720efb392b2621aafd55d25923ab4c8a422dbdd727e2fe43cd1b35170e5",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-moving-notification": {
+        "sourceSha": "6eaf4c1c56f8efdccabd76b865b60855fec8a91708d889c5a0e12518950291f6",
+        "translationSha": "dd71fb20911c26e0388321c9b30a4a04d83e31f1102a6b2760cd8cd3897b16c5",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-joint-custody": {
+        "sourceSha": "90dfd9b7a148671831ac5034414310766f0f03305b0b2c588a6d99bc17aaa90c",
+        "translationSha": "f143da0edd7ea90e53703e3398e8d679a4755251b885f4f4da03ee43d08110c0",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-child-maintenance": {
+        "sourceSha": "9ab8b6ad351f2eac0801ce9bfedd10d03ba831f66e16a1c3d4ca6f6c5edc0352",
+        "translationSha": "4d607aee25cdf0fcb022a269066f2d94992396eae536d9d00d86be757181e257",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-custody-residence": {
+        "sourceSha": "0c25cd11e904d171596c5638ca02a451235de568336d755253f44521717ee361",
+        "translationSha": "a77e37e8b319f7199305f57180b766a6aa72f08b5d0e25e10d4575648cba649d",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-kela": {
+        "sourceSha": "7bb1ed3f6aa77b2edfec1d7d28d597edb500711a2c2f7ff591a21a59b59a084d",
+        "translationSha": "21d3a5506a803d604891a05800dca27411dda03939595c8bebbd708f2b3ee9b8",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-residence-benefits": {
+        "sourceSha": "ec597359c9f01d59a59bc1bc3e4a97e9feb931a8b8db85c919de9f95c44404c7",
+        "translationSha": "11acd937a628647469f8ebcaf1d723ce62fc82f289f7d9338de015248760d736",
+        "status": "MACHINE_DRAFT"
+      },
+      "law-emergency-care": {
+        "sourceSha": "161e2e605a27f548517744f0fe6b6c6a450628da3133ee1b6eaf1dd640fc3bb2",
+        "translationSha": "87c57de4e1916f5186d353419848d70b25fd55d3b7a76b22cb8c7dbe4ae6ca38",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-sweden": {
+        "sourceSha": "b2d9f987ba902ac4cae090f7de5b729a15f0e7886d6db510326f00e3e39d2795",
+        "translationSha": "9b7e2341a53f7e0943fc0de7d25ab0d5c19b2982472f14478d40437736296189",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-russian-conquest": {
+        "sourceSha": "cb4a805b29355c742423f01118b3c2972bcc29f1b1848e7d94eba980ec5aba28",
+        "translationSha": "85abd9a023efd61b3cb44920cbb331c338204b5695c333086462f8bbc3c405e0",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-reformation": {
+        "sourceSha": "69a3a296e20aefe87e99da989b67e121123a9ab1767f6801c15b6f68ea339d06",
+        "translationSha": "081467756d434e31d115c4b3753c13c8adbb12d061b99114fba395c7f091da6b",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-first-university": {
+        "sourceSha": "f60e2986e8f7d130036bf891325751eb5ab34c40789c8f430849b08f59281e13",
+        "translationSha": "39f119e0a59e00a906be74115b925a73465cec8a1b1e2bc493447c728d73e1b4",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-autonomy": {
+        "sourceSha": "84d7c878ee209935e0e8fcf943d9f5b8cf8f88fd6412912c5abb663ecd73ab04",
+        "translationSha": "47529683607fa3c6f6f50fff5452e5aca2395914dba2a298fce2b0f9d6854404",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-suffrage": {
+        "sourceSha": "450cd60e1b84568ab8ba992a1f51d9b0403da52851adafc70733a6cdb1fbe5a8",
+        "translationSha": "8a8ce14952547fd3c74473dd9e5e6f73e45a98715b1b79df0b6295eaa5321e69",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-capital": {
+        "sourceSha": "63429c8a4564fff33beaa726ca65b072a0c958f40b10ff985175455caa597efb",
+        "translationSha": "7ff6d35f5468e4344da0800fb4f7d6432fd29294f1842dea9de3909b8781dafd",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-first-women-mps": {
+        "sourceSha": "ca2b4ba51fa6d9bbfffe546cf273fc07e29e4336fddfcbe70938a4eb255ad1bd",
+        "translationSha": "51f116a0790b301169cf6aea19f6f3c8290d67523f3328710a75e4b7c54913d7",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-independence": {
+        "sourceSha": "6a30130983027f9abbfdf4bb4df78a1a6851457250ce56bf56c16ed7c41ebccb",
+        "translationSha": "993e32e96e399409021b12a7d3e1f4129bb41e6e11c62ef1e2c8853ec2ea5c6e",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-recognition": {
+        "sourceSha": "697dbdede7420d9b56bce2b9fd1e1ee9ad5c36d98fc1672eca2414bf5f707908",
+        "translationSha": "45d819a3f7d997304f4a70733dc6ca1a72b2d573f9c4b134ed004a87c7ec73f3",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-civil-war": {
+        "sourceSha": "e80b2572a029954a8af606ea99e1e320fa61f1a10af07ee4c4aed17da5833d52",
+        "translationSha": "a1e4c6356ce9eae053bebc42d9733d01c0f00f9af74a87679bafb78b8c4ffe4c",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-republic": {
+        "sourceSha": "0705ac371894825b891fa4aca8e750f849ca7d8660a6437138fb72f1dc558b7d",
+        "translationSha": "cd11f2831359903b4fc385d1df3e394f6a752d5a19d1319edade6ace0abd2e92",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-winter-war": {
+        "sourceSha": "1c4b33175722568a19be9bf911713901afe4e3e0f44b14fd590bd7202b4e1878",
+        "translationSha": "5695217aecad433513f8197270471da26db913cea80875ddec6608ce8760e740",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-continuation-war": {
+        "sourceSha": "faf6b6b1e368cba2eea3f59c1be10d79624bea5366f993234d3503150918a374",
+        "translationSha": "00b3414592a34608f130dffaca3bdc18077d10ddd9f47f681cc3f453ccaee368",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-not-occupied": {
+        "sourceSha": "66d404ba3f18e6c196cc7d8201623f03abc2b5be390612556bfd79e4bf392de5",
+        "translationSha": "8e75291ae3765c00a268ed6d7f33c1b687aa4d3e7257565ea228c7a099c0a2cf",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-ceded-land": {
+        "sourceSha": "2d75d09901cc6fe9470526639b895fd5fb56f43d29c601ea31a2cc1c1579b29b",
+        "translationSha": "5908674dae22f29aac700c8b2eab9be2b965ffebd24e2987fca7c431d2946120",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-evacuees": {
+        "sourceSha": "9e04a3a051a5f9820684c7dd091ca2f4b2d4e4ea51614cffe28000d06e4ad19e",
+        "translationSha": "18ae95f5f64519659d4fb881cb955817ac80242088bd0103607a545a5be1d2e4",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-reparations": {
+        "sourceSha": "7cb120e9d386715996e377a1f7c3f154c0253c9e1a29d6fb5c1ed833e5d8be04",
+        "translationSha": "9f3bab914db3d45c33225ed5fba5fd4b3555329d90c489da266aa530c98194a2",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-reparations-paid": {
+        "sourceSha": "dd163998f0dc866da4d2e75e283eb28de47cdb6c3d65ec6ddf3e674212119ad4",
+        "translationSha": "b500b802e3a8181b189802d4c21ce0a060f1f21cd9e64ac2f7a822579752b8f3",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-olympics": {
+        "sourceSha": "0fce3d3cc494ce65bbbcab6bb5946fea91249b220666d1cb046074da6fb986b9",
+        "translationSha": "b8f931ae19e588dc55679541609ce31fa9387183c9aaca5057deec49d61d9504",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-helsinki-1975": {
+        "sourceSha": "1895bf7b6b2149de5f4be2e2ac2792922668ff809718124e804cf2b689cee547",
+        "translationSha": "99549e001ab0cf2129263bbbde6a4840e04fed054dfd9776f5dd3c6200c0c4ea",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-eu": {
+        "sourceSha": "53c82f31cbb1760db05e7ebdc9efa427d847c30d51fb57a85d901cbeff175c95",
+        "translationSha": "2475756882eeff03567dcea0a033c77538f2c312892c531e63bdbda14f416f6b",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-euro-cash": {
+        "sourceSha": "32a5d1498e0b20853710514a8938cf416a8b1c2c9d2acc42ce29f5ffea34e8c4",
+        "translationSha": "4f9ddd7a6bdd1d80599b42b025da41f4a6b0061de4e8396a42c79368de26b4f9",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-nato": {
+        "sourceSha": "462cbd9cb0d642f5a4fcacaccc1ecae8f6e34eab78abd15ea639f486c981ba64",
+        "translationSha": "b8d7f4ad0bdeb7dc66cc4dfb9c147866df1c1917a6f63ceb40b29428ea889808",
+        "status": "MACHINE_DRAFT"
+      },
+      "hist-nato-article5": {
+        "sourceSha": "3a536db3ab88eeee665804918c049b3057b11c6cde6d80d0060e21cd0665ca50",
+        "translationSha": "cb7f3a2ef7cf86b6d36ec4516330721fcf31c189b10dd027b874effdc17d5ebb",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-languages": {
+        "sourceSha": "f59edd7230970aeb5c61b075ac32dbe762311f4c8cc187958e8ec57f0b239da2",
+        "translationSha": "8b56015be00f5cdd095397e8c5a79ee2cc82bf141fc47fe8e14245e749cf2b37",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-mother-tongue": {
+        "sourceSha": "9eb6fb1bd18a3b104c53b13830098421fffdfc9ad8971cae8cc635de02fe0150",
+        "translationSha": "2410d21783a3fe4cdbb6647a37b30df1d7f182bee56ccb733b93ca414856abf5",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-aland-language": {
+        "sourceSha": "900a34eabd77b6e95aebb22fecfeba42efcdccfcdcf9a4ed958eeea27db20f1a",
+        "translationSha": "d89e24fe89334787ebea008fc5a9e2cbfad59f1c11c178f706601e9c558ee942",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-aland-demilitarised": {
+        "sourceSha": "6d0e99f67395f4d7e1bb3ff23eafd34c26c990f8b43ab2765d07bd3f2833da58",
+        "translationSha": "302d39ee2d8c94b08b20095bc277e797e3ad6c62f4156ecf0ed665d8c62c8c82",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-sami": {
+        "sourceSha": "e572b3fd6b237155210892d75994442c4dbcae03c91dc55e92d956917fb9f91f",
+        "translationSha": "0fb478c833571c5d5f55f2c2a50419dbc72e112783ad0e6b1a0ba35b5ec2439b",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-sign-language": {
+        "sourceSha": "82d140267bb79eb5be075b3f36c3cd76a584c60c75943a09e5cc3441069d33cb",
+        "translationSha": "cecc353f75a7e9f452d87acadd0db056b2f928dceed1a1732c035d12abcdee26",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-sami-autonomy": {
+        "sourceSha": "5a0ed68ad68874031bfb05d29e639c9812eb0e6111c95932748549729721b4b1",
+        "translationSha": "3683f7bea90e947d049dd7422534ffc5405dc1624be03a5ef33e202b46226205",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-largest-church": {
+        "sourceSha": "79ab133ab693f29e5918bb98c59222db77c996b01de491a1818aa9360557500d",
+        "translationSha": "ae95350e8df411814e12717eff0cdce2800fddbb1a41223428e4b52b18992b68",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-church-status": {
+        "sourceSha": "d869a20dc1b026ca96e4fe41f829d4509353f417853b5f505a4a2879f558c05f",
+        "translationSha": "405adf42cc51a7177d0aae246434399d09964e9df918dc0be185e7ae36fe7aae",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-found-community": {
+        "sourceSha": "edbd1f550b3269161bfa289738ea4ae2da3996a97100b06ca2c728feabdaf612",
+        "translationSha": "f3c14185d2496df5c3d72d01ad7351622aa2597a328724832553dfe1174eac02",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-independence-day": {
+        "sourceSha": "8e5a73c6ae8ded06b26358155e3fd83ff31859e80b69f09154c6bd858dd680dc",
+        "translationSha": "612dfdbadf84dbc6340b0c43cdeb1674bebd5354b3cf77be5d8d3fa5a8b2fdc5",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-midsummer": {
+        "sourceSha": "69e51acaf466a7e7c2c39736fd12266846aebbb9f0bf9c7860f1ad3fee9c711a",
+        "translationSha": "2879f49cf91a0f29303bf4e23101964e8bbb29278bf46a8493ce8fc14f1beda8",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-may-day": {
+        "sourceSha": "54ac64400e251769db6c7bc9c5bc34cd08a34797dd1463876a0c71a626c7da89",
+        "translationSha": "f7729558fb12dd0cb0b433b4ce398404ba993d768c9555faf4f0db1061cf66aa",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-national-animal": {
+        "sourceSha": "da284b9f80525426d909255d53c6d44d28ec34bc72b850a978a55afbb5305504",
+        "translationSha": "52cf7fe65e1937b265fd98ff5a7376fb68b05aa7daa677c280904f43a58be117",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-kalevala": {
+        "sourceSha": "ef333fc88a1e9a9625e6a70995d8ad6bc894b0ceddb4384349183b84fc7dc2c4",
+        "translationSha": "804c11d2fc7bb7b92c218201a15058e931b1ad80d6d1d9928117e966f8020c93",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-library": {
+        "sourceSha": "2ebbf73cff94b81bfd78dceb9f9c6f51a55a9e3f89d94c5e31ea3b23916982e6",
+        "translationSha": "09760c175df706835d752ff18ebc301dbc8fb1047bc7b01a7bf684352a46b61a",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-library-fee": {
+        "sourceSha": "5c5bf23bced754b73582dbe02736930ede44b35b51cc7fd345ab29574a4324e2",
+        "translationSha": "f2baf57029702d459ee7cfd0cad245edf7cc9af5a7870415b0e8de5c2aa4b045",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-library-return": {
+        "sourceSha": "1603c8c7b3aee759e9669b8d6e9e880cb1522289230f2b9bdc9d617c8f34ce95",
+        "translationSha": "3ac577b3b84a9af17e10bbd1ee26a8e8cd5cee259791113fd1b3933dca1436ba",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-library-free": {
+        "sourceSha": "6c1e55ca6baf3ef9a4a4fba9d6245f1acfa9af55974fbad68f6b89576a7edc61",
+        "translationSha": "f69ed9ad5581d9a744ec0e72137137c0a883d9def3fec5a9150474ae9f96e2d5",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-voluntary-work": {
+        "sourceSha": "400fc4e36a54b6a088de6f4b11410158f9793673d74c84e7e7067e4871a03b2e",
+        "translationSha": "7d105dd5308092cda865e5190a0fa2821d07671c2c2fa97926645ece40bf2072",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-association-foreigners": {
+        "sourceSha": "e436e6643a6520bbe4351277dea6442601764ab2cc4b1312af40d8d42bc18f5d",
+        "translationSha": "9aa6a3ab8f8b2766c7d7e6aa2352dba30fe3a04da12c3e55b818779cd6f23cbb",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-association-members": {
+        "sourceSha": "3692da114f45a8e15d7a30107f80b6f070f35e823a9f1d0de2b32f1be9a66fd2",
+        "translationSha": "1deb9022833b23a64014d6e768367cea13e225355602b11522efa1ed69c9bde6",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-comprehensive-school": {
+        "sourceSha": "52ee2142f1b40b04c3fe0b8b03f83dcc9c9609b3aa996a0159fb6105076a62bd",
+        "translationSha": "d5aaa4b681db1fafd7e0d219e92a5125ca1ab7eb7ef1c5f3e56841e121586946",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-compulsory-education": {
+        "sourceSha": "7883ab85bfb94b46368ec3f6f3f28803c58a52e557c68c82076a69c17d14475d",
+        "translationSha": "1051e4c0bc2abf82358b8e8ea5f5f023ef18590706fcd628d8ae6ac8048144f6",
+        "status": "MACHINE_DRAFT"
+      },
+      "cult-pre-primary": {
+        "sourceSha": "17d6f37655564e85c2804fc3ee9250a4c6908aee0e40d0284448614fa9357ed8",
+        "translationSha": "8c9f1e1a7214901785d165ee3dc3e7910fa0fb277bee07cd5065f89ab20797d3",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-emergency": {
+        "sourceSha": "c61136316ce270ff6b49f8463e4be8c1b7fe67757a22a60ac23fa6eb4563bf3c",
+        "translationSha": "b7fb756c49a8a19025bec881d5124f3103335257571114ebc016f5f95a48007b",
+        "status": "MACHINE_DRAFT"
+      },
+      "demo-emergency-call": {
+        "sourceSha": "66b7d2080ae861f1d8c3f55f23668a1677a2906509f89e7bddcc6c96b4a3b4b1",
+        "translationSha": "66613e01b21778bcf870a403859aeadbb913dfe87fb6351ed5f997b9d34c4536",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-112-free": {
+        "sourceSha": "1269f983e7d630831db36fd99201924fbeffa93e7c3af3ea7db76e041e47cb93",
+        "translationSha": "fc2b29f77ccf330e6eccddd0c7e36c5de6c0cdb3220bc6e38b9a5944e1af4ed8",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-112-queue": {
+        "sourceSha": "ad98d608c2f1594d6132d56850f2f7e7cff2db9743fab04b0c7fb1374ac1a3d1",
+        "translationSha": "bc4b76d738f795aa6b74b2471d6dd3be452ac3428c7c86d6c07c6f6dea623de2",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-report-anywhere": {
+        "sourceSha": "35cfc4b593a0117e6655f0d17063386dd10e6ad8903590abd67f9ee9215894aa",
+        "translationSha": "ed9875e3638f28b8d828a32063025ec24806fcb7e2e0524240eadc74ed928f43",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-online-report-hours": {
+        "sourceSha": "714ee168226edd03f8cf100f468c11f4cce5875f053c54871852711b09ce0f01",
+        "translationSha": "9955f603a9c4eb525f682e6c3e3486500324ab5922d9b0752f960da2c99ccd35",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-lost-passport": {
+        "sourceSha": "532b4afded67012ce89937405107edbc55166f41d6676f5d0ba0e3463f1e6c1d",
+        "translationSha": "4433ea69c96f42a4de4ce259a0544042a808cd10880db2f1c02f0265dc345db9",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-smoke-alarm": {
+        "sourceSha": "55b1f231dc3bf7e9273ebcbdc656518adbf2ba35d57bbe8659e79e692163ab26",
+        "translationSha": "16fc3ba772eef3c308df929302f61cf12483b0bb92bd4af3c473c3d5fbcf9665",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-smoke-alarm-area": {
+        "sourceSha": "83e8087b2949c04f36229d2e9eb3a82a5d0e6971656d22ed9a26ccfdb6a5c480",
+        "translationSha": "5a097a53763b977c722adf2fc67d6c87780c38c11fcf7ec40bedfcb1938853a1",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-rental-alarm": {
+        "sourceSha": "945d860301e83760a793696f9b323a83bb35ba3a9bb58326d7c9fc7a25a7abfb",
+        "translationSha": "eb0f4d444a4ae460c7721833c5cb70809842cdd4c0a3a20bfedfbb0c1fd26f8e",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-grease-fire": {
+        "sourceSha": "9238dd7630ce8d408ad5a818e01e115ee49f837e8f0a9527d3800ed38be14dd9",
+        "translationSha": "634d55280a7646893e0513009c358ab0549bc4ee172f4c603a456ab79b27bff1",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-no-lift": {
+        "sourceSha": "c3c4df9d9260bac05ca8ec9d5769100bd9e89952e352a1fb76cbbb8f41621f62",
+        "translationSha": "35c5fb75a4463a4a4ef3e361335299ed4e8b3bfb04fcf6dfd5b9ef24691f6bf8",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-warning-test": {
+        "sourceSha": "c2bdcbcc607b42731e074ca28a780e800247d3ed6b26b32dc5d18e2da3dfa16b",
+        "translationSha": "d7f84d3f4d3d4e84b763384f471a4c6c43497b6ddb1f605cdf34a33efad53734",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-warning-sound": {
+        "sourceSha": "d7967c93d187faebc332e17085dc6b89865431fa40066a2ff41dcf7fba849445",
+        "translationSha": "2e983e47fe8bff18b097b2cd891559dcfb7f000edc94df300764bf0df3448eb3",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-warning-action": {
+        "sourceSha": "b08613dfa5d4c40bc4277360d549590340dee99c7261cfbedc55589530f3bd6f",
+        "translationSha": "f5163932cef20a535d8e460f4149d7f9b2323adad23efa6892d2c35c2a73b4d0",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-warning-phone": {
+        "sourceSha": "7cd20d98e4bdf9759de57b7dd38f42990a4e0204435e4a1b82209d8b55d628f6",
+        "translationSha": "08f83ec6b2f3cd7153a150d89bcdce19511dacab2ca9b5be432da3fafe632ce7",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-72-hours": {
+        "sourceSha": "63ea04e20a86d2d4682f9f0750c359c4556f7539a464f9d616dda54fe6ff76ea",
+        "translationSha": "7f77d19d6616a58989bebaa96749cab3027c39521a1c6f70fc20a82b6ff38246",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-home-supply": {
+        "sourceSha": "d5d141cf157fc5a01bfe356050dced2627807fe6dff7264c7f32d03d33993dff",
+        "translationSha": "ddd6f92a56daae90d593524fcca3bf52f61a6b37cda1ef450556a7d7f7e0bece",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-conscription": {
+        "sourceSha": "0d16162d2603c9e3790d9ad640a55d8a1c76ddc41a13fde7c118cf2a73ae3f77",
+        "translationSha": "e91bcb3764019fa3073335853dca56a8d58727075dd465765257817817889eb1",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-nollalinja": {
+        "sourceSha": "c3bf47df9047672497b131228a790beab885de8cb57fb73afdd634a4eeba37ee",
+        "translationSha": "6f8f4f9ad89fd41e85ed98076075f85fdf899be8b36b9647d0031e8aab2f998a",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-violence-culture": {
+        "sourceSha": "cd8325e199aac45bcf70ecaa88c4673d87825da393b15b30862ca2147fc6fd2b",
+        "translationSha": "acee9ba4575244693a847a721af603a6f1306668d1d0f1e6b80b2061809f15b9",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-child-welfare-notice": {
+        "sourceSha": "875aecd8d6ec2eeef7af2bd573c20b6ecabc96545d4179e3d474dcee3e66735c",
+        "translationSha": "231efda0fd3f126fc4b8dcc7f749a1e880149cee9158417ff65ae9ef4b5215af",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-right-hand-traffic": {
+        "sourceSha": "3dbcaa1d4efcb082dcd5182a590d82cf4c561c2e4a942dfd1859beb4b398d681",
+        "translationSha": "7a17a23c4d3f1cde8011ec711096457a7d23466228e808bf7b4f2b41e48b3033",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-drink-driving": {
+        "sourceSha": "76bfacc96a3e172d59e51cb2274bef3548846df079cb6947d344d35aa0c1afec",
+        "translationSha": "113e05225215e60dff982e48515d46020975ac8a2d5109741c86b070e3e3dcb9",
+        "status": "MACHINE_DRAFT"
+      },
+      "safe-winter-tyres": {
+        "sourceSha": "5e1cc67a2ebdcfd361691a68df4ebf8f721eb8a02f2bf83210d41ec8562a71d1",
+        "translationSha": "a6b7330905df00f00486f614bd6926b4c8e64430494c026be6a5a28e32fac212",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-id-tools": {
+        "sourceSha": "5dbf0d23ebae0fe4b66771f4817908566fdd8c42ea5f28301a569d5100e19c97",
+        "translationSha": "abffe15fb34618d6a4d15f06462f081332da4411d49a425503a6cc8761209fbc",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-id-authenticator": {
+        "sourceSha": "a10eb2614622dba8a1e69a11c71ffb304953f5eba14235a655d799364066044d",
+        "translationSha": "74a7508a80bc6b7926fe3079a2e5d53095215b72048ab2993090fee6ca1953ff",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-id-logout": {
+        "sourceSha": "47ba9ecfc2bbbfe6994e99a69e9e58bcab16604073220abfdb6c63f88ee532b3",
+        "translationSha": "dff8357fac183a0b8708dac290044d195a6e84bd5dddb8c412dc1db7d06c0c6d",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-id-own-codes": {
+        "sourceSha": "6a0574522089d64ff725bbb6df65d758b90fe8756a4b9b01629fe59ab20cd67d",
+        "translationSha": "4bc67dcb6a9bd8b1b8b076fc4c608a69eca3887140234c4fc5340d9e7d371b60",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-id-never-ask": {
+        "sourceSha": "81bb982b1b245f912e74860092a4784a81f382f16c5be2f1d97080563748dd4e",
+        "translationSha": "aed3e204a21bd4f3bb86a8678321808d260c6d3035d495b90ca5bf07b7f68cc1",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-authorisation": {
+        "sourceSha": "8f56ee3fede0adfe764c42b003b9041ae97cb7e0662d1cbc9fd6cf7c4adb0890",
+        "translationSha": "d3665d312d02e6f16d3d734f34656abecf9ce61148cd2f4981486fafbe7282fd",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-authorisation-ids": {
+        "sourceSha": "c88f356e1c21f8ed92614aded430fb49e5e47f3b2ec4a0fc442b99825e082747",
+        "translationSha": "3bae745a9d94a4f76dfcf189ea1b99308b0228b26f45b3604b6c730351c44546",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-messages": {
+        "sourceSha": "e0a3f0eb660534324643c8bfc0e886db0642aeb498f149bf8d564bc7a4facb15",
+        "translationSha": "1da0de4d7e9bd72e83526fbdce320876961c499b4b082ae7a60bf9e4154ebe0a",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-messages-mailbox": {
+        "sourceSha": "a3c369f3013d67859227a792d0c828fd8a69440058d13ab2ac6187941575cf22",
+        "translationSha": "e9d952f6de4e074a3bae663e1cf9730abb2b65c16a6dc687a4df6ddabd56503a",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-tax-card": {
+        "sourceSha": "cd7004b1eb80f95b6a55e010adab159dac196afd9867bae2e42d6183995c1492",
+        "translationSha": "ebe05e33056e6204d97bf3b0d8c4251cdd11782c3d8b5e53000b36a06b9e7863",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-omavero-children": {
+        "sourceSha": "90bc3365860b2e156ccc6d258fd92ba646755c99f8c3def03cef5b017044b166",
+        "translationSha": "2eb6e6deb561da6677b208e2566d984d42ba077dfabda3697d7fee7236d56ccc",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-move-online": {
+        "sourceSha": "fa180a527aa5f4911d9ec3922e3b9d0dcd0782e4b0c16aa706dceb68ac56b29d",
+        "translationSha": "f0148ff12f6dd375a3af38f64703566defb8258cc42a8a9315dab1b0bbbdbbe3",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-move-always": {
+        "sourceSha": "d37a81efdcd7f668dbf426fd01ccccc1c0db13c2f6eebe4ff938a5ee41e8387e",
+        "translationSha": "6fb16c762193d71f8271acc778705c92f5ded38b159c584296c30da1824aa186",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-move-phone": {
+        "sourceSha": "d33d1511af51b2305c6e03e65a129fc1260fb6c631829879f874047dda8df5db",
+        "translationSha": "38211a840dee9908508d67105fc72224c02b8952fdcd4eadc08c218ad7a74a37",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-prescriptions": {
+        "sourceSha": "a8da8d1ea15fc13001a771f56ec45edf9161a0a4224f3c607b04d9ceab26e1ef",
+        "translationSha": "fb7f35b9875479279f3ec1b5fe4e2046f87ab18f39c7e9da46679d3bcbead407",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-omakanta": {
+        "sourceSha": "1384e89cbf068cfae9e39b2d143e83d5f36003763aaa12017d385acbea4d3563",
+        "translationSha": "916fa40a7b8fe8d18b26022335877c36c28658cce2320992fb6300d8a481bfca",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-renew-condition": {
+        "sourceSha": "67c083441cdee61514e63a627c392d71aa7a382840c9c114b23507fd67ba70d6",
+        "translationSha": "30e567ea6a884cc80c71b8048eefefee934379668af982f4910237981082d952",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-kanta-access": {
+        "sourceSha": "7a13ed7327789b884b56014ce35cc6347c6a864c2f7a570b5201322de61ea6a8",
+        "translationSha": "527297346930e1f9734eace7792331f31dbb03ec2a633d0a99b878f3b0520d3f",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-scam-hurry": {
+        "sourceSha": "c29ea2f04b06349e6af5eb551a2984362a749231f5c2591bffd869ac3221ed3e",
+        "translationSha": "38e2ca4ffe139ced67e6296b2d2b13c254e79a49872a1ba1c58961fc80f465d9",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-scam-respond": {
+        "sourceSha": "a46c916abad3824f255a6d305abcaed1e6d28f3ab2eddb0ca325dff6cddffdc3",
+        "translationSha": "3100d6c397259d07684f08205415cdc6baaf38b38bd1c0cec7bbbea869e5defe",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-scam-bank-first": {
+        "sourceSha": "17769fc4025af4443476a14fe460ef123e9e5cdddbc031221db9008a51ae2ebb",
+        "translationSha": "7722e58ac1080c328f672ec3eeac77926df79aa8637d3b424ebc3b801a617db0",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-scam-genuine": {
+        "sourceSha": "47677e9e585bb7b3182b6d8b51be13381bb58540aa47c98d4fe8b714138a1008",
+        "translationSha": "f09762a8a2fb7713f59e2ddd1b06dc80e54a0275f3a62c3c204f26b054e6f8b8",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-data-copy": {
+        "sourceSha": "f5216c3bf47411855bbb4d395cd2e3db419e8d421f4ca537a038df208d6443eb",
+        "translationSha": "2c8d5ac7bcbfa45842c2cffc83788acc4e6c997eb41e3045eb3672a6a5470ad0",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-data-month": {
+        "sourceSha": "ee971cf5805f800167533240d30c991d2251f7062b0e3569816542a7d64e9bb5",
+        "translationSha": "f228db04f319a9ec5e77dace8e8c838931e098223dfca164ba2580cef9858af4",
+        "status": "MACHINE_DRAFT"
+      },
+      "dig-data-ombudsman": {
+        "sourceSha": "d4e65c63282b7b797b22985bd3fc2f1f4bad5baca8515541302e0dc16e4ad67a",
+        "translationSha": "0a110c136a94b2f1dbca8f4548b88b2bc47c35c749bcbff257d71a376601b5a0",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:democracy": {
+        "sourceSha": "f0beba413ec8098656032351823873319926b82431360476af9621b6def06e3c",
+        "translationSha": "1123caf3bffe5c6a35605da52369803b8966a3f8a9a8a22b387be9ce82ea7d41",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:democracy": {
+        "sourceSha": "39ba25ac9ad962b77682d926123b3b5f12dc379f68057b4bb278fb95fb40f283",
+        "translationSha": "530a1c743d2f9aa3057435214778d092583ff14954fd68ab3a92bb2b381ce244",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:rights": {
+        "sourceSha": "92f8b56c30f02179148bfd843fea51d3affa508ef679bc5f8ac4f1d34c5eaec7",
+        "translationSha": "95c0df59f8feca61a522224f11ff4b547873ae24e98196a5b79d427822ffbb99",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:rights": {
+        "sourceSha": "97a26a84e238eac39b81c072c8e8ba4bb256981f99531cd6b3fda30df62d2c40",
+        "translationSha": "57625bc671554815d530dbe3913685eaec65e0b2e8e6aba89cf8cdb7915fc81f",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:equality": {
+        "sourceSha": "ed92c7881e343f86699ca40d0e4428613fd34633a7bdbe176cc26e80cfd6604e",
+        "translationSha": "974fa1f3d652869ec640b1be348265c7b50b8b230cf1a1e8d6d364728995fc07",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:equality": {
+        "sourceSha": "41b850047e462dc8b6006aa8a094a5b83327e53e4fe55c1860eb07d069e223e9",
+        "translationSha": "fbb4c0dad810341e6567678ecaca838b26ad91862fef6b9ec424918a4a3ccfed",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:laws": {
+        "sourceSha": "5596b6206b76f619ef997d42e74d59c7c49786194a7ca7b9d1e9a235e69a1427",
+        "translationSha": "e35076d7425b421597703c8e69e0a475f573e6dcd60bb89e0b98e0fe885863c7",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:laws": {
+        "sourceSha": "d64520ee86f9c9eea18d664e37cc0fd6cbdd95dceea50400a7da69454019cfb1",
+        "translationSha": "607084cf4fd467d760aaf34cf6ea0d61ee1e2e309edea5b1e8778b8b2d5bc77f",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:history": {
+        "sourceSha": "a04427d3863b5b54f1b6173c194cc3b47073d2c2c25a004e0ee07be1e51cd8be",
+        "translationSha": "af429a1f3a8daea1cf16cd602353e05fdba9117103057283567ae51013226012",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:history": {
+        "sourceSha": "31e0728e79da73f1685dfd2dac4cab65015272d919c76dfa410d6765f1c4b39c",
+        "translationSha": "ea7b9a5629e0c7a42b6b73aff2371e15f3a2a3084e544d599ab2f6196986345e",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:culture": {
+        "sourceSha": "0e71b2f7ba9fd9cfb76b5bf47f887ad8f87206e7ff5abd2f1898cd3f524623d5",
+        "translationSha": "557f15173671bca2735ce7ad741603c3fede6c287e6cc38fc0e54563613fc755",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:culture": {
+        "sourceSha": "7b855fb321aed6c39763a123df0b6a1b68a0bd566219875761c8d8b554188b1a",
+        "translationSha": "ba4b64308cdc65c73f1b6bedf5bf42c79a472c85da64e0142bdf9b3d0d628f89",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:safety": {
+        "sourceSha": "6fb4e53cf250b76f9c44323aa0947d169d7b4a9c2123a2454b149989529280c9",
+        "translationSha": "687a48def2cb6897f2c829791bf569f67e6d6d38ffda58016ce107e49f8ca537",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:safety": {
+        "sourceSha": "2dc91510dbd048578758ddd53e35127b9e471ba3770ee9c8140b6502072f8e08",
+        "translationSha": "b7bf8e4e3d0ac5add5bc65cdd7473b32a2efd153f8c5877cca311b01188c572a",
+        "status": "MACHINE_DRAFT"
+      },
+      "topic:digital": {
+        "sourceSha": "601ab7048de04714177bc7072e6e9ad81871637999a6eca1db5134687a137c4b",
+        "translationSha": "524cbfd3188ec9679e2d40bb040d64382223fa5c689e60779bda9e4bb2af6a81",
+        "status": "MACHINE_DRAFT"
+      },
+      "lesson:digital": {
+        "sourceSha": "a619f9da6bfd474fe7068c9da53c5da11f871c3ec421b0d52c735d5da8160b3a",
+        "translationSha": "5454eae032fd24baac63aed29529fda3301fcb94032d3a7b4fbdf69835498279",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-powers": {
+        "sourceSha": "078e535adc6165f4e6fb897c3debfbfd5d60c78a79952fc93aa3089f7ef56988",
+        "translationSha": "bb80c2df6f7f3ff9a407ef1c55f523a85164556e59032fe7a2f4ac3ec5dae787",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-parliament": {
+        "sourceSha": "26102996c253463b116f70133c6f33bbac387aa5626849aa4ed07d11b02a0893",
+        "translationSha": "602160dc9bb69d3057398b0a481b70215a055062a4132cec867fcff2123f2845",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-elections": {
+        "sourceSha": "5d61ee2ac83f84668a7df01a8bd9b001adca25f63d816ea5b54ec6d5b20c0c6a",
+        "translationSha": "939ba7ae35ea97f23305881cfad50788c4873157bf8a8e66d097b9bc15ff319b",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-president": {
+        "sourceSha": "a7e628c81813394b53dcdfcc98d557a39ddbf39494274cbec50b033539dd87af",
+        "translationSha": "c67469c15f7d63966b8e078454b5b138c452f8d5f6b8d1b07b8574c7b7d6a413",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-government": {
+        "sourceSha": "3185f888d1e9904f77c4f4adea00a1c92a371d44f6391abe042952bbc04048cc",
+        "translationSha": "9a47547390babc8995c4fcd69627c241eddbd636a8f22d619caac98a71a5295a",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-local": {
+        "sourceSha": "bf487bb9eba77269c93afd0e503b3fec17a0d7b328477b74735a4b004b34b0e8",
+        "translationSha": "3e88277a20a974ffd119fd23e66a8f96bab69ab8dd38d4860d701b333172026a",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dem-participation": {
+        "sourceSha": "ab062592e4a86ac09a50dd82eb56598496afa7e8d0cde4cac7f73025a155ba07",
+        "translationSha": "8eba206fdfc88be5997a2a543a6a071c290dbbb4067a3ff58fa4cbf2c76ecb5d",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-scope": {
+        "sourceSha": "5e51dd53ca72959ae5eeaa35af4a00d970930172f9148445bec1e2350891c26c",
+        "translationSha": "58f2013868220e806922202d72cdd80da690774294cf1123b40c838177e880a6",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-expression": {
+        "sourceSha": "7bf133c92d146e1a1475bb1961d49bbe56db53f5f0747f1e63c4c4d7facb9dd6",
+        "translationSha": "c7e9661477e02a192a050a9f3e3027b76d274c3bc0d4dc031856ed514df77c63",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-religion": {
+        "sourceSha": "c33ff1f8030b9bfe9e065db0354a93fef6757a644b99478be44834950d4dcd32",
+        "translationSha": "eba069e0f0aa3c3bd3b1a624da7c2fb10a2b2e5d51a0dc561d290889294ea4c1",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-assembly": {
+        "sourceSha": "58ddf327c6ef664a99a013cba711d0a17b033c25c3284d2d655351f02569a67a",
+        "translationSha": "fc97f6c0e65ebf1782a8494b87008a9010f50667cc32a81a853a22ade47a3204",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-privacy": {
+        "sourceSha": "93f9a9ce020537694e9672235d0d7b70e2eed31d61a86042252fc6ed1558e3b0",
+        "translationSha": "b47d176b40b386ef231e6f85ae8338936de28c8938a996585a76a4181e450e70",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-education": {
+        "sourceSha": "80a84bb874d5e4695ccaef8970291e59da39d85898050cbe5480cf4e1b7c3011",
+        "translationSha": "0ce9093bef8248d565b9daf99b6512be5ced1a17a54430e1f2e968898569f842",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-legal": {
+        "sourceSha": "6450855d680977dadad82389caf535e09639cb3e86a3c7f565cd77ffa468266e",
+        "translationSha": "9eac4e1a92476a67832682153f2874ea8b4ea02467ff569cb32ed9442f7915d0",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:rights-child": {
+        "sourceSha": "11033c72f4acbef150703514269426f1f32e6ee93a2592697d32c4fb6ca7d016",
+        "translationSha": "8423f1044f9f39ae24ad833427eacb0d4d16c218369711cf62adb087652e4b5c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-law": {
+        "sourceSha": "319a6f05b4e4808af69cbe550f81a5b2537348d5004a03048ad63e2f725929e7",
+        "translationSha": "de0fbe1163b30b1aa22a9f469cf10e181fc17bd81991a0b196195ea313921083",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-grounds": {
+        "sourceSha": "f35df45f473fcf9b6bb6bd7597696a722a002955eabd04a52a0748ced3c087d9",
+        "translationSha": "8b765153538ec4751d78521ee694f99f0cac77617ba04c9357676b78de83e85c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-work": {
+        "sourceSha": "0606fd9574a0ea8bb81469ef008b1d9a1d972cdcab361dbffac65fdbf9a1a1f3",
+        "translationSha": "2affae99da182927057210659895fbe1790e06c569a5549d4aae6875e9dd4b78",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-gender": {
+        "sourceSha": "e6389c2802fb348166d4f4aa7cf7f58ed7aff17addc0bc78d7a14a073d0833cd",
+        "translationSha": "b9754a1ab056a7477f064cda946ae932059c8da406afa6f5e0289273ed58519b",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-family": {
+        "sourceSha": "a2003567b30d8e463c157cf9313ba3510e0f65c6e0b95aef11e4b46ab05a4e1a",
+        "translationSha": "b70deeb24d3d50e1435d8f03fb377e525ddf48131a4617d9446c5e2681410807",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-help": {
+        "sourceSha": "9e4bc21d7dbf5f4add988286b0dc7e862f463a75b3e53bee24c718dc2606badc",
+        "translationSha": "fa0946e6a5b806ee6ecc2e0a3bc908fe580e2c1edcc06dcc49523e2668d95290",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:eq-disability": {
+        "sourceSha": "0da779bdf6639dfdcc779295421a1807eb7ad3152b48ea5e50d7ef0c53e4ab82",
+        "translationSha": "879b4516e612ced7abc20a514523e14f04a71c641a33c21bce240c608a411bd8",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-everyone": {
+        "sourceSha": "3c93ba4af80585c933781fc33216c1248e80284db1e8667d3cb98e60b48dd263",
+        "translationSha": "03a03cf1ddd6880972b071808df2de4890bfe7c77c54fd887ce688051942c8ec",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-employment": {
+        "sourceSha": "0ceb90e06ed646b0938b7fef6f614868f33a475c9bcfe4ba9dc89264d1f80185",
+        "translationSha": "cd79a8544b70d865abdb41cf2ab663311a74c1c92658fedbd325511530addc2c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-work-safety": {
+        "sourceSha": "44449988279950e416792b6ba575cd8681ab605acaab67d5b956232dc14fc86a",
+        "translationSha": "3dc29588dba7e5eb383ac6c85bb3cf629295d7fb4ab84e0601f7cb75926f09fd",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-taxes": {
+        "sourceSha": "c41386dd897fa2b1eeb0fea2c840d5442bc0a4d7ac31f359d9eaaad098b1b426",
+        "translationSha": "90c5e72affb89385822feda078b615445bc4d018853fe3004a9329af4ca37c8b",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-housing": {
+        "sourceSha": "8f61938c340961c56b93635383d3ac93af1c7024d82590c3ccd519bd8dc163a3",
+        "translationSha": "1daef39e98bd037883a544a07d4c4302dc6a76ee7a84ff4ad284bce68e0c8c28",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-family": {
+        "sourceSha": "06b52d88e430f5a934c6fa71d8d6499fb8e88ade6f952340533d9cddb0e8fb37",
+        "translationSha": "6e4adb3755cd5889a40ccac34899796e1e47c05d3ed6da740ce6c8aa852ec747",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:law-social": {
+        "sourceSha": "c7f0ad2a88f92e0cfc5295f81a549a1cc9eaefe811789b2723329236e34c053e",
+        "translationSha": "b3b9b45d60154f55f081c4ac566e163ab84bdeb372634c507bc29632f8500162",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-sweden": {
+        "sourceSha": "84d6a74dd271ad1f70a00ed6a2e548295b5584d3ff3aced304e4bd8c209406ae",
+        "translationSha": "e039f4f11776a95f34800937998fe04541b6299e308d444de89fc7c3a05f20e5",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-autonomy": {
+        "sourceSha": "b46dea58a7f876c00259f75cba4460f85ad17f7c94580dd37ea4f8a5ae9bd032",
+        "translationSha": "eb878a770a1998e68ea96a732c09e696bbdb1341798ac63af5e97b24158ec652",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-independence": {
+        "sourceSha": "7bfd8633b19f5b83cd0f7c8f7c18d6b3c4b586972f4488d80675b0bedc4210cf",
+        "translationSha": "ed81867ee5f01e6ed5cd25bd7c6d0dadb48fcb99aaa56c0b52d12e041909ba15",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-wars": {
+        "sourceSha": "9eb4515a79061099f9cd91b923102d0423dcb284b9fac632eb04d16db774a39a",
+        "translationSha": "1e02b69a772258cf5d971c1d1d5afa7a4ca44dac1a19358fb9da2cc215f8c237",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-postwar": {
+        "sourceSha": "e1a0dd0f332da2d54cb468790a2eba6fd9e28c09d8d92c01c26eb03e5026a98e",
+        "translationSha": "788cddb7756d9e8e78b6894968a75407a1dfb10432f834cd13fcaba54c027a69",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:hist-integration": {
+        "sourceSha": "d18784a92d25481b14d02e7f2d2c455237d8fe03c5f9145bb8cd9c66cc6eafec",
+        "translationSha": "a5644cb6096fcee7e5cddca7ec7ecd5f78eda092a5d3731b8c7590af8bf7646e",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-languages": {
+        "sourceSha": "f981113ca62a7b4f63ae2e8a3b80843c8c3e3bfc98e02baad284edfbde964983",
+        "translationSha": "f7203b073edc4c859bb68b9bbe3ae0d3a92ce25f93d1ccba6332ef264a866315",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-minorities": {
+        "sourceSha": "692645ea542d2f3628a4c2e8b392f6a18bb8af9732a2d44ebb29f718f7db0a38",
+        "translationSha": "f07b233654c715943b7ce66d8ef10651052949b8e3fd9d04164748c2f4281a66",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-churches": {
+        "sourceSha": "82fe0004fa09972b0726543ce58b0c949e68dd6d87b4413781d44df2bcb1ea2d",
+        "translationSha": "47d40a3a94b26a63574b0bbe4ddc4499065868819cc520495a05e8bdec78414c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-symbols": {
+        "sourceSha": "5e314f4b558f267111ed2e517196b6b67ce4836cd68100996438f3cc7d1cacba",
+        "translationSha": "3a38da4bdd116ffa07f4a1def35811da269ecccae49229e0a9d422ab3ae7c45c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-services": {
+        "sourceSha": "c46e6b352fc58191c4c7074409cf3460604bf8ad52f830604d8aeba333bad1ca",
+        "translationSha": "d13f43d1051266b1d4d9c14e5f2a341ee939f7bbb1d43fa5fc10c33109845096",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-civil": {
+        "sourceSha": "fca24f1bb431066ca9051514a1c2aa5c15a470d66f34735c96f7461f0e4e86b2",
+        "translationSha": "0c4281a25296209972bbaf7f622bbed95b7fee7dda137771554ca318274180ba",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:cult-education": {
+        "sourceSha": "6f1850984c584d928e2aa8026f148f60e9ed993c41906abb95ce3e631f0b44ba",
+        "translationSha": "1db70ccd3ae2f3407ef675c66436f67588eccb134e679f6ae879315df8c4b45c",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-112": {
+        "sourceSha": "5482ac491f37d0ef169ced938823b81ace315b18da0465899c927e6e773652a0",
+        "translationSha": "1bd3c62cad167d9474ebd94e959b59b63ba38c027707e5c6c147a37b7323ed5a",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-police": {
+        "sourceSha": "c7b3592dc5fdeaf6ea394d41ebfbd96d9b9d8549e13ec8e58e38c69d21db487b",
+        "translationSha": "b4760d0f8a186368d747b4d59858028bc7776af1e78ecabf1e383850e26b3dc7",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-home": {
+        "sourceSha": "5f76d723e2e5d7a36a6edacd9af49c66706efcacad20c9147403bdd59faf575f",
+        "translationSha": "e640eeb61b18c372c2a1df8796a5dc16924d1955f05968e3d89455f4778a0f0a",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-warnings": {
+        "sourceSha": "46d34610b294a63dbcae2c9e832b2cd482361377b95abbee85e1ed63c2e4c479",
+        "translationSha": "21c52f958d4e80f08c58bc58c49ace43161ffe64de9182ea422998234f1f14b6",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-preparedness": {
+        "sourceSha": "da399c94fafe0c697c2edb75c6dc7883e86e7254d9bf0e8eb92595945bba468f",
+        "translationSha": "660b0fb7626ef051a8dec963895e07f85dca1e838b061dfa00a8d008f725e52e",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-violence": {
+        "sourceSha": "29e72635bd7e36e75f50cf85a5a12a49cf6f37a85b3223d32d419435bbe87754",
+        "translationSha": "0d98118ba8ce39ec7b2241cd23e409c9c28bdef69abeffb27c371fb65bae2f47",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:safe-traffic": {
+        "sourceSha": "ff2cca0556f5d70328f014c7811673a06cbb4ce29cef32edaf6229f602be2b1d",
+        "translationSha": "a79ae1aa92668f3147ff0fdf694fad8aaee47e872019f600b639512841c8f0b8",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-identification": {
+        "sourceSha": "a1872da4ecbc545499e94601b2c4f3adc9ebe9340c205e6a58bfd0487577883e",
+        "translationSha": "4b0868ff32d09b78ff2d55019e31d547a28540499d0e5e4b03719596cc7bf0c7",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-suomifi": {
+        "sourceSha": "9ea6fda3107c5ec4700416d52c55eacb97deda1ba1744678155e4cbb3f1c5821",
+        "translationSha": "750740283fe61519b8fd1be65d41d5fefcf0b1324708b75df6f1e58727103bf0",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-services": {
+        "sourceSha": "4dada6aa20f4164ae8e3eff7778772376ec3151ed575cb35b65f3aae8696a46c",
+        "translationSha": "7a4c230a4f4a7097646028687cd0c23eb6a1cf903817d78745d6e376c158e54e",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-health": {
+        "sourceSha": "1c5802e4af983c3c7f62f74484b0937ec685d629a3284423a997ede64f4a8a6b",
+        "translationSha": "eea1286abf61ba5860669170051e8154a5d2080b648b615ef78ad6186dd2c5e2",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-scams": {
+        "sourceSha": "3bf94968297eaadedb3fd494016d684a09e60b6d05705f6680a37db7a51120d6",
+        "translationSha": "0b48e5cb31321e6a11f20c47f6e02b269de4129af13412e923e5bc10e5339205",
+        "status": "MACHINE_DRAFT"
+      },
+      "objective:dig-data": {
+        "sourceSha": "143c3aff3dbb291f0eb9cde887f55e97525af065d4df8b9168743d63d024b4db",
+        "translationSha": "da0d033f09f78f145f96d989e2928544903e055f3be1d5fb8f224ce61d43d80d",
+        "status": "MACHINE_DRAFT"
+      }
     }
   }
 }

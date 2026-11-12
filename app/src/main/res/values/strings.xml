@@ -353,6 +353,8 @@
     <string name="privacy_policy_link">Tietosuojaseloste</string>
     <string name="privacy_policy_url" translatable="false">https://kansalaistreeni.vercel.app/tietosuoja</string>
     <string name="feedback_url" translatable="false"></string>
+    <string name="feedback_email" translatable="false">dmitry.gurbanov@protonmail.com</string>
+    <string name="feedback_subject" translatable="false">Kansalaistreeni %1$s</string>
     <string name="question_counter" translatable="false">%1$d / %2$d</string>
     <string name="why_read">Miksi? Lue selitys</string>
     <string name="mastery_title_start">Aloitetaan!</string>
@@ -413,6 +415,13 @@
     <string name="lesson_thai_missing">Tälle osiolle ei ole thainkielistä selitystä. Lue teksti opiskelukielelläsi.</string>
     <string name="vocabulary_meaning_thai">Merkitys thaiksi</string>
     <string name="vocabulary_thai">Thai: %1$s</string>
+    <string name="language_estonian">eesti · viro</string>
+    <string name="explanation_also_estonian">Lisäksi viroksi</string>
+    <string name="explanation_estonian_title">Selitys viroksi</string>
+    <string name="explanation_missing_estonian">Tähän kysymykseen ei ole vironkielistä selitystä. Lue selitys opiskelukielellä.</string>
+    <string name="lesson_estonian_missing">Tälle osiolle ei ole vironkielistä selitystä. Lue teksti opiskelukielelläsi.</string>
+    <string name="vocabulary_meaning_estonian">Merkitys viroksi</string>
+    <string name="vocabulary_estonian">Viro: %1$s</string>
     <string name="onboarding_language_title">Valitse kieli · Choose your language</string>
     <string name="onboarding_language_note">Valikot ja ohjeet näkyvät tällä kielellä. Voit vaihtaa sen myöhemmin asetuksista.</string>
     <string name="onboarding_study_title">Koe on suomeksi tai ruotsiksi</string>
@@ -467,4 +476,8 @@
     <string name="recap_tile_streak">Putki</string>
     <string name="recap_week">Tämä viikko</string>
     <string name="home_path">Aihepolku</string>
+    <string name="test_info_title">Tietoa kansalaisuuskokeesta</string>
+    <string name="test_info_body">Maahanmuuttoviraston mukaan (tarkistettu 10.11.2026):\n• Koe koskee 18–64-vuotiaita, jotka hakevat kansalaisuutta 1.3.2027 tai myöhemmin.\n• Koe tehdään sähköisesti koetilaisuudessa suomeksi tai ruotsiksi. Siinä on monivalintakysymyksiä, ja se on maksullinen.\n• Kysymykset perustuvat Maahanmuuttoviraston oppimateriaaliin, joka julkaistaan vuodenvaihteessa 2026/2027.\n• Myös Suomessa suoritettu suomen- tai ruotsinkielinen ylioppilastutkinto tai korkeakoulututkinto täyttää edellytyksen.\nTarkista ajantasainen tieto Maahanmuuttovirastolta. Tämä sovellus ei ole virallinen.</string>
+    <string name="test_info_link">Maahanmuuttoviraston sivu</string>
+    <string name="test_info_url">https://migri.fi/ukk-suomen-kansalaisuus</string>
 </resources>

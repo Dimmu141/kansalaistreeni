@@ -31,7 +31,7 @@ class OnboardingFlowTest {
 
     /** Step 1 (interface language) and step 2 (exam language and support) lead to the disclaimer. */
     private fun throughLanguageSteps() {
-        await("Choose your language"); rule.onNodeWithText("Continue").performClick()
+        await("Choose your language"); rule.onNode(hasScrollAction()).performScrollToNode(hasText("Continue")); rule.onNodeWithText("Continue").performClick()
         await("The test is in Finnish or Swedish")
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("Continue")); rule.onNodeWithText("Continue").performClick()
     }
@@ -47,7 +47,7 @@ class OnboardingFlowTest {
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("English · английский")); rule.onNodeWithText("English · английский").performClick()
         await("Choose your language")
         rule.waitUntil(10_000) { runBlocking { app.container.settings.settings.first().explanation == ExplanationPreference.ALSO_ENGLISH } }
-        rule.onNodeWithText("Continue").performClick()
+        rule.onNode(hasScrollAction()).performScrollToNode(hasText("Continue")); rule.onNodeWithText("Continue").performClick()
         await("The test is in Finnish or Swedish"); rule.onNodeWithText(examNote).assertIsDisplayed()
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("Swedish questions")); rule.onNodeWithText("Swedish questions").performClick()
         rule.waitUntil(10_000) { runBlocking { app.container.settings.settings.first().studyLanguage == StudyLanguage.SWEDISH } }
@@ -55,7 +55,7 @@ class OnboardingFlowTest {
         // Back returns to the previous step instead of leaving the app.
         rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         await("Choose your language")
-        rule.onNodeWithText("Continue").performClick(); await("The test is in Finnish or Swedish")
+        rule.onNode(hasScrollAction()).performScrollToNode(hasText("Continue")); rule.onNodeWithText("Continue").performClick(); await("The test is in Finnish or Swedish")
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("Continue")); rule.onNodeWithText("Continue").performClick()
         await("Before you start"); rule.onNodeWithText("Start").performClick()
         rule.awaitDescription("Study language: Swedish")

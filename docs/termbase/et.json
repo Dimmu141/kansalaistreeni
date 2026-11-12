@@ -1,0 +1,997 @@
+{
+  "language": "et",
+  "version": 1,
+  "rules": [
+    "The exam is taken in Finnish or Swedish. On first mention in an Estonian text, an institution, office, document or procedure marked keepFinnish is followed by the Finnish word in parentheses: «Soome parlament (eduskunta)».",
+    "Use the rendering in 'et' for every occurrence; do not swap in a synonym.",
+    "Use plain modern Estonian (about B1 level) addressed to the reader with sina; avoid long legal compounds where a common word works.",
+    "Finnish and Estonian look alike but many words differ in meaning (false friends such as hallitus/valitsus, kunta/omavalitsus, vaalit/valimised); always translate from the meaning, never by copying the Finnish word.",
+    "Do not substitute Estonian institutions for Finnish ones (no õiguskantsler, Kaitseliit, Riigikogu): describe the Finnish institution and keep its Finnish name in parentheses.",
+    "Dates as 6.12.1917 or «6. detsember 1917»; Arabic numerals; euros as in Finnish (5 €); keep names of services (Kela, OmaVero, Suomi.fi) unchanged.",
+    "Do not add facts, advice or hedging that the Finnish text does not contain."
+  ],
+  "terms": {
+    "lainsäädäntövalta": {
+      "et": "seadusandlik võim"
+    },
+    "eduskunta": {
+      "et": "Soome parlament",
+      "keepFinnish": true
+    },
+    "tuomioistuin": {
+      "et": "kohus"
+    },
+    "riippumaton": {
+      "et": "sõltumatu"
+    },
+    "hallitusvalta": {
+      "et": "täidesaatev võim"
+    },
+    "valtioneuvosto": {
+      "et": "Soome valitsus",
+      "keepFinnish": true
+    },
+    "kansanedustaja": {
+      "et": "parlamendiliige",
+      "keepFinnish": true
+    },
+    "vaalikausi": {
+      "et": "valimisperiood"
+    },
+    "talousarvio": {
+      "et": "eelarve"
+    },
+    "valtio": {
+      "et": "riik"
+    },
+    "äänioikeus": {
+      "et": "hääleõigus"
+    },
+    "vaalipäivä": {
+      "et": "valimispäev"
+    },
+    "kuntavaalit": {
+      "et": "kohalikud valimised",
+      "keepFinnish": true
+    },
+    "kotikunta": {
+      "et": "elukohajärgne omavalitsus",
+      "keepFinnish": true
+    },
+    "aluevaalit": {
+      "et": "piirkondlikud valimised",
+      "keepFinnish": true
+    },
+    "yhtäjaksoisesti": {
+      "et": "katkematult"
+    },
+    "Euroopan parlamentti": {
+      "et": "Euroopa Parlament"
+    },
+    "ilmoittautua": {
+      "et": "registreeruma"
+    },
+    "toimikausi": {
+      "et": "ametiaeg"
+    },
+    "presidentinvaali": {
+      "et": "presidendivalimised"
+    },
+    "peräkkäinen": {
+      "et": "järjestikune"
+    },
+    "ulkopolitiikka": {
+      "et": "välispoliitika"
+    },
+    "ylipäällikkö": {
+      "et": "kõrgeim ülemjuhataja"
+    },
+    "puolustusvoimat": {
+      "et": "kaitsevägi",
+      "keepFinnish": true
+    },
+    "pääministeri": {
+      "et": "peaminister",
+      "keepFinnish": true
+    },
+    "ehdokas": {
+      "et": "kandidaat"
+    },
+    "kierros": {
+      "et": "voor"
+    },
+    "tasavallan presidentti": {
+      "et": "vabariigi president",
+      "keepFinnish": true
+    },
+    "hallitusohjelma": {
+      "et": "valitsusprogramm",
+      "keepFinnish": true
+    },
+    "luottamus": {
+      "et": "usaldus"
+    },
+    "parlamentarismi": {
+      "et": "parlamentarism"
+    },
+    "ministeri": {
+      "et": "minister"
+    },
+    "nimittää": {
+      "et": "nimetama"
+    },
+    "kunnanvaltuusto": {
+      "et": "volikogu",
+      "keepFinnish": true
+    },
+    "kunta": {
+      "et": "kohalik omavalitsus",
+      "keepFinnish": true
+    },
+    "hyvinvointialue": {
+      "et": "heaolupiirkond",
+      "keepFinnish": true
+    },
+    "pelastuspalvelut": {
+      "et": "päästeteenused"
+    },
+    "aluevaltuusto": {
+      "et": "piirkonnavolikogu",
+      "keepFinnish": true
+    },
+    "kansalaisaloite": {
+      "et": "kodanikualgatus",
+      "keepFinnish": true
+    },
+    "aloite": {
+      "et": "algatus"
+    },
+    "ehdottaa": {
+      "et": "ettepanekut tegema"
+    },
+    "laki": {
+      "et": "seadus"
+    },
+    "kansanvalta": {
+      "et": "rahvavõim"
+    },
+    "vaikuttaa": {
+      "et": "mõjutama"
+    },
+    "perusoikeus": {
+      "et": "põhiõigus",
+      "keepFinnish": true
+    },
+    "ulkomaalainen": {
+      "et": "välismaalane"
+    },
+    "ihmisoikeus": {
+      "et": "inimõigus"
+    },
+    "julkinen valta": {
+      "et": "avalik võim"
+    },
+    "kuolemanrangaistus": {
+      "et": "surmanuhtlus"
+    },
+    "kiduttaa": {
+      "et": "piinama"
+    },
+    "sananvapaus": {
+      "et": "sõnavabadus"
+    },
+    "mielipide": {
+      "et": "arvamus"
+    },
+    "julkaista": {
+      "et": "avaldama"
+    },
+    "viranomainen": {
+      "et": "ametiasutus"
+    },
+    "asiakirja": {
+      "et": "dokument"
+    },
+    "julkinen": {
+      "et": "avalik"
+    },
+    "uskonnonvapaus": {
+      "et": "usuvabadus"
+    },
+    "uskonnollinen yhdyskunta": {
+      "et": "usuühendus"
+    },
+    "omatunto": {
+      "et": "südametunnistus"
+    },
+    "vakaumus": {
+      "et": "veendumus"
+    },
+    "suostumus": {
+      "et": "nõusolek"
+    },
+    "uskontokunta": {
+      "et": "usuühendus"
+    },
+    "mielenosoitus": {
+      "et": "meeleavaldus"
+    },
+    "ilmoitus": {
+      "et": "teade"
+    },
+    "yhdistys": {
+      "et": "ühing"
+    },
+    "yhdistymisvapaus": {
+      "et": "ühinemisvabadus"
+    },
+    "ammattiliitto": {
+      "et": "ametiühing",
+      "keepFinnish": true
+    },
+    "järjestäytyä": {
+      "et": "organiseeruma"
+    },
+    "perustaa": {
+      "et": "asutama"
+    },
+    "lupa": {
+      "et": "luba"
+    },
+    "yksityiselämä": {
+      "et": "eraelu"
+    },
+    "luottamuksellinen": {
+      "et": "konfidentsiaalne"
+    },
+    "kirje": {
+      "et": "kiri"
+    },
+    "salaisuus": {
+      "et": "saladus"
+    },
+    "kotirauha": {
+      "et": "kodu puutumatus"
+    },
+    "kunnia": {
+      "et": "au"
+    },
+    "perusopetus": {
+      "et": "põhiharidus",
+      "keepFinnish": true
+    },
+    "maksuton": {
+      "et": "tasuta"
+    },
+    "kansalliskieli": {
+      "et": "rahvuskeel"
+    },
+    "tiede": {
+      "et": "teadus"
+    },
+    "taide": {
+      "et": "kunst"
+    },
+    "oikeusturva": {
+      "et": "õiguskaitse"
+    },
+    "hakea muutosta": {
+      "et": "edasi kaebama"
+    },
+    "oikeusasiamies": {
+      "et": "parlamendi ombudsman",
+      "keepFinnish": true
+    },
+    "valvoa": {
+      "et": "järelevalvet teostama"
+    },
+    "rikos": {
+      "et": "kuritegu"
+    },
+    "rangaistus": {
+      "et": "karistus"
+    },
+    "lyödä": {
+      "et": "lööma"
+    },
+    "väkivalta": {
+      "et": "vägivald"
+    },
+    "lapsi": {
+      "et": "laps"
+    },
+    "täysi-ikäinen": {
+      "et": "täisealine"
+    },
+    "ottaa huomioon": {
+      "et": "arvesse võtma"
+    },
+    "yhdenvertaisuus": {
+      "et": "võrdne kohtlemine",
+      "keepFinnish": true
+    },
+    "samanarvoinen": {
+      "et": "võrdväärne"
+    },
+    "lain edessä": {
+      "et": "seaduse ees"
+    },
+    "syrjintä": {
+      "et": "diskrimineerimine"
+    },
+    "hyväksyttävä peruste": {
+      "et": "aktsepteeritav põhjus"
+    },
+    "syrjiä": {
+      "et": "diskrimineerima"
+    },
+    "vamma": {
+      "et": "puue"
+    },
+    "vuokranantaja": {
+      "et": "üürileandja"
+    },
+    "kansalaisuus": {
+      "et": "kodakondsus"
+    },
+    "kielitaito": {
+      "et": "keeleoskus"
+    },
+    "työnantaja": {
+      "et": "tööandja"
+    },
+    "seksuaalinen suuntautuminen": {
+      "et": "seksuaalne sättumus"
+    },
+    "työnhakija": {
+      "et": "tööotsija"
+    },
+    "rekrytointi": {
+      "et": "töölevõtmine"
+    },
+    "uskonto": {
+      "et": "usk"
+    },
+    "palkata": {
+      "et": "tööle võtma"
+    },
+    "raskaus": {
+      "et": "rasedus"
+    },
+    "perhevapaa": {
+      "et": "lapsehoolduspuhkus",
+      "keepFinnish": true
+    },
+    "työsyrjintä": {
+      "et": "diskrimineerimine tööl"
+    },
+    "työsuojeluviranomainen": {
+      "et": "tööohutuse järelevalveasutus",
+      "keepFinnish": true
+    },
+    "äidinkieli": {
+      "et": "emakeel"
+    },
+    "työehdot": {
+      "et": "töötingimused"
+    },
+    "tasa-arvo": {
+      "et": "sooline võrdõiguslikkus",
+      "keepFinnish": true
+    },
+    "sukupuoli": {
+      "et": "sugu"
+    },
+    "palkka": {
+      "et": "palk"
+    },
+    "palkkasyrjintä": {
+      "et": "palgadiskrimineerimine"
+    },
+    "tulla voimaan": {
+      "et": "jõustuma"
+    },
+    "mennä naimisiin": {
+      "et": "abielluma"
+    },
+    "avioliitto": {
+      "et": "abielu"
+    },
+    "pakottaa": {
+      "et": "sundima"
+    },
+    "vapaaehtoinen": {
+      "et": "vabatahtlik"
+    },
+    "puoliso": {
+      "et": "elukaaslane"
+    },
+    "aviopuoliso": {
+      "et": "abikaasa"
+    },
+    "yhdenvertaisuusvaltuutettu": {
+      "et": "võrdse kohtlemise volinik",
+      "keepFinnish": true
+    },
+    "tasa-arvovaltuutettu": {
+      "et": "soolise võrdõiguslikkuse volinik",
+      "keepFinnish": true
+    },
+    "vammainen": {
+      "et": "puudega inimene"
+    },
+    "työympäristö": {
+      "et": "töökeskkond"
+    },
+    "muuttaa": {
+      "et": "muutma"
+    },
+    "kuljetuspalvelu": {
+      "et": "transporditeenus"
+    },
+    "henkilökohtainen avustaja": {
+      "et": "isiklik abistaja"
+    },
+    "noudattaa": {
+      "et": "järgima"
+    },
+    "oleskella": {
+      "et": "viibima"
+    },
+    "velvollisuus": {
+      "et": "kohustus"
+    },
+    "onnettomuus": {
+      "et": "õnnetus"
+    },
+    "poliisi": {
+      "et": "politsei"
+    },
+    "järjestys": {
+      "et": "kord"
+    },
+    "työsopimus": {
+      "et": "tööleping",
+      "keepFinnish": true
+    },
+    "allekirjoittaa": {
+      "et": "allkirjastama"
+    },
+    "suullinen": {
+      "et": "suuline"
+    },
+    "kirjallinen": {
+      "et": "kirjalik"
+    },
+    "vähimmäispalkka": {
+      "et": "miinimumpalk"
+    },
+    "työehtosopimus": {
+      "et": "kollektiivleping",
+      "keepFinnish": true
+    },
+    "koeaika": {
+      "et": "katseaeg"
+    },
+    "työturvallisuus": {
+      "et": "tööohutus"
+    },
+    "työohje": {
+      "et": "tööjuhend"
+    },
+    "turvaväline": {
+      "et": "kaitsevahend"
+    },
+    "perehdyttää": {
+      "et": "tööle sisse juhatama"
+    },
+    "verokortti": {
+      "et": "maksukaart",
+      "keepFinnish": true
+    },
+    "tulo": {
+      "et": "tulu"
+    },
+    "periä veroa": {
+      "et": "maksu kinni pidama"
+    },
+    "progressiivinen": {
+      "et": "progresseeruv"
+    },
+    "veroprosentti": {
+      "et": "maksumäär"
+    },
+    "verorahat": {
+      "et": "maksuraha"
+    },
+    "vuokrasopimus": {
+      "et": "üürileping",
+      "keepFinnish": true
+    },
+    "vuokra": {
+      "et": "üür"
+    },
+    "vuokratakuu": {
+      "et": "üüritagatis",
+      "keepFinnish": true
+    },
+    "irtisanoa": {
+      "et": "üles ütlema"
+    },
+    "irtisanomisaika": {
+      "et": "etteteatamisaeg"
+    },
+    "muuttoilmoitus": {
+      "et": "elukohateade",
+      "keepFinnish": true
+    },
+    "huoltajuus": {
+      "et": "hooldusõigus"
+    },
+    "yhteishuoltajuus": {
+      "et": "ühine hooldusõigus"
+    },
+    "elatusapu": {
+      "et": "elatis"
+    },
+    "ero": {
+      "et": "lahkuminek"
+    },
+    "huoltaja": {
+      "et": "hooldaja"
+    },
+    "sosiaaliturva": {
+      "et": "sotsiaalkindlustus"
+    },
+    "etuus": {
+      "et": "toetus"
+    },
+    "vakinaisesti": {
+      "et": "alaliselt"
+    },
+    "hätätilanne": {
+      "et": "hädaolukord"
+    },
+    "hoito": {
+      "et": "ravi"
+    },
+    "valtakunta": {
+      "et": "kuningriik"
+    },
+    "rauha": {
+      "et": "rahu"
+    },
+    "valloittaa": {
+      "et": "vallutama"
+    },
+    "uskonpuhdistus": {
+      "et": "reformatsioon"
+    },
+    "luterilainen": {
+      "et": "luterlik"
+    },
+    "yliopisto": {
+      "et": "ülikool"
+    },
+    "autonominen": {
+      "et": "autonoomne"
+    },
+    "keisarikunta": {
+      "et": "keisririik"
+    },
+    "yhtäläinen": {
+      "et": "võrdne"
+    },
+    "pääkaupunki": {
+      "et": "pealinn"
+    },
+    "itsenäisyys": {
+      "et": "iseseisvus"
+    },
+    "tunnustaa": {
+      "et": "tunnustama"
+    },
+    "sisällissota": {
+      "et": "kodusõda"
+    },
+    "tasavalta": {
+      "et": "vabariik"
+    },
+    "hallitusmuoto": {
+      "et": "valitsemisvorm"
+    },
+    "talvisota": {
+      "et": "Talvesõda",
+      "keepFinnish": true
+    },
+    "jatkosota": {
+      "et": "Jätkusõda",
+      "keepFinnish": true
+    },
+    "miehittää": {
+      "et": "okupeerima"
+    },
+    "hävitä": {
+      "et": "kaotama"
+    },
+    "luovuttaa": {
+      "et": "loovutama"
+    },
+    "maa-alue": {
+      "et": "maa-ala"
+    },
+    "asuttaa": {
+      "et": "ümber asustama"
+    },
+    "väestö": {
+      "et": "elanikkond"
+    },
+    "sotakorvaus": {
+      "et": "sõjakahjutasu"
+    },
+    "tavara": {
+      "et": "kaup"
+    },
+    "täysimääräinen": {
+      "et": "täies ulatuses"
+    },
+    "olympialaiset": {
+      "et": "olümpiamängud"
+    },
+    "päätösasiakirja": {
+      "et": "lõppakt"
+    },
+    "Euroopan unioni": {
+      "et": "Euroopa Liit"
+    },
+    "jäsen": {
+      "et": "liige"
+    },
+    "käteinen": {
+      "et": "sularaha"
+    },
+    "valuutta": {
+      "et": "valuuta"
+    },
+    "Nato": {
+      "et": "NATO"
+    },
+    "puolustusliitto": {
+      "et": "kaitseallianss"
+    },
+    "yhteinen puolustus": {
+      "et": "kollektiivkaitse"
+    },
+    "turvatakuu": {
+      "et": "julgeolekutagatis"
+    },
+    "ruotsi": {
+      "et": "rootsi keel"
+    },
+    "Ahvenanmaa": {
+      "et": "Ahvenamaa",
+      "keepFinnish": true
+    },
+    "virallinen kieli": {
+      "et": "ametlik keel"
+    },
+    "demilitarisoitu": {
+      "et": "demilitariseeritud"
+    },
+    "maakunta": {
+      "et": "maakond"
+    },
+    "alkuperäiskansa": {
+      "et": "põlisrahvas"
+    },
+    "saamelainen": {
+      "et": "saam"
+    },
+    "viittomakieli": {
+      "et": "viipekeel"
+    },
+    "itsehallinto": {
+      "et": "omavalitsus"
+    },
+    "kotiseutualue": {
+      "et": "koduala"
+    },
+    "kirkko": {
+      "et": "kirik"
+    },
+    "erityisasema": {
+      "et": "eristaatus"
+    },
+    "verotusoikeus": {
+      "et": "maksustamisõigus"
+    },
+    "itsenäisyyspäivä": {
+      "et": "iseseisvuspäev",
+      "keepFinnish": true
+    },
+    "juhlia": {
+      "et": "tähistama"
+    },
+    "juhannus": {
+      "et": "jaanipäev",
+      "keepFinnish": true
+    },
+    "kesämökki": {
+      "et": "suvila"
+    },
+    "vappu": {
+      "et": "volbripäev",
+      "keepFinnish": true
+    },
+    "kevät": {
+      "et": "kevad"
+    },
+    "kansalliseläin": {
+      "et": "rahvusloom"
+    },
+    "karhu": {
+      "et": "karu"
+    },
+    "kansanruno": {
+      "et": "rahvalaul"
+    },
+    "eepos": {
+      "et": "eepos"
+    },
+    "kirjastokortti": {
+      "et": "raamatukogukaart"
+    },
+    "lainata": {
+      "et": "laenutama"
+    },
+    "hukata": {
+      "et": "kaotama"
+    },
+    "laina-aika": {
+      "et": "laenutusaeg"
+    },
+    "palauttaa": {
+      "et": "tagastama"
+    },
+    "kirjasto": {
+      "et": "raamatukogu"
+    },
+    "vapaaehtoistyö": {
+      "et": "vabatahtlik töö"
+    },
+    "kokous": {
+      "et": "koosolek"
+    },
+    "peruskoulu": {
+      "et": "põhikool",
+      "keepFinnish": true
+    },
+    "vuosiluokka": {
+      "et": "klass"
+    },
+    "oppivelvollisuus": {
+      "et": "koolikohustus",
+      "keepFinnish": true
+    },
+    "toinen aste": {
+      "et": "keskaste"
+    },
+    "esiopetus": {
+      "et": "eelkooliõpe",
+      "keepFinnish": true
+    },
+    "hätänumero": {
+      "et": "hädaabinumber"
+    },
+    "päivystäjä": {
+      "et": "hädaabikõnede vastuvõtja"
+    },
+    "jono": {
+      "et": "järjekord"
+    },
+    "ruuhka": {
+      "et": "ummik"
+    },
+    "rikosilmoitus": {
+      "et": "kuriteoteade",
+      "keepFinnish": true
+    },
+    "lomake": {
+      "et": "vorm"
+    },
+    "poliisiasema": {
+      "et": "politseijaoskond"
+    },
+    "passi": {
+      "et": "pass"
+    },
+    "henkilökortti": {
+      "et": "isikutunnistus",
+      "keepFinnish": true
+    },
+    "palovaroitin": {
+      "et": "suitsuandur"
+    },
+    "neliömetri": {
+      "et": "ruutmeeter"
+    },
+    "kerros": {
+      "et": "korrus"
+    },
+    "taloyhtiö": {
+      "et": "korteriühistu",
+      "keepFinnish": true
+    },
+    "sammutuspeite": {
+      "et": "tuletõrjetekk"
+    },
+    "tukahduttaa": {
+      "et": "lämmatama"
+    },
+    "hissi": {
+      "et": "lift"
+    },
+    "tulipalo": {
+      "et": "tulekahju"
+    },
+    "väestöhälytin": {
+      "et": "ohusireen"
+    },
+    "vaaramerkki": {
+      "et": "ohusignaal"
+    },
+    "äänimerkki": {
+      "et": "helisignaal"
+    },
+    "sulkea": {
+      "et": "sulgema"
+    },
+    "ikkuna": {
+      "et": "aken"
+    },
+    "puhelin": {
+      "et": "telefon"
+    },
+    "kotivara": {
+      "et": "kodune varu",
+      "keepFinnish": true
+    },
+    "varautua": {
+      "et": "valmistuma"
+    },
+    "varasto": {
+      "et": "varu"
+    },
+    "asevelvollisuus": {
+      "et": "ajateenistuskohustus",
+      "keepFinnish": true
+    },
+    "maanpuolustus": {
+      "et": "riigikaitse"
+    },
+    "auttava puhelin": {
+      "et": "abitelefon"
+    },
+    "uhkailu": {
+      "et": "ähvardamine"
+    },
+    "uhri": {
+      "et": "ohver"
+    },
+    "lastensuojelu": {
+      "et": "lastekaitse",
+      "keepFinnish": true
+    },
+    "liikenne": {
+      "et": "liiklus"
+    },
+    "oikea": {
+      "et": "parem"
+    },
+    "päihtynyt": {
+      "et": "joobes"
+    },
+    "rattijuopumus": {
+      "et": "joobes juhtimine"
+    },
+    "talvirengas": {
+      "et": "talverehv"
+    },
+    "tunnistautua": {
+      "et": "end tuvastama"
+    },
+    "mobiilivarmenne": {
+      "et": "mobiilsertifikaat",
+      "keepFinnish": true
+    },
+    "sovellus": {
+      "et": "rakendus"
+    },
+    "kirjautua ulos": {
+      "et": "välja logima"
+    },
+    "tunnukset": {
+      "et": "kasutajatunnused"
+    },
+    "pankkitunnukset": {
+      "et": "pangatunnused",
+      "keepFinnish": true
+    },
+    "valtakirja": {
+      "et": "volikiri"
+    },
+    "valtuus": {
+      "et": "volitus"
+    },
+    "käyttäjätunnus": {
+      "et": "kasutajatunnus"
+    },
+    "digiposti": {
+      "et": "digipost"
+    },
+    "postilaatikko": {
+      "et": "postkast"
+    },
+    "alaikäinen": {
+      "et": "alaealine"
+    },
+    "veroasia": {
+      "et": "maksuasi"
+    },
+    "asunnoton": {
+      "et": "kodutu"
+    },
+    "puhelimitse": {
+      "et": "telefoni teel"
+    },
+    "resepti": {
+      "et": "retsept"
+    },
+    "terveystieto": {
+      "et": "terviseandmed"
+    },
+    "uusiminen": {
+      "et": "uuendamine"
+    },
+    "lääke": {
+      "et": "ravim"
+    },
+    "ammattilainen": {
+      "et": "spetsialist"
+    },
+    "huijaus": {
+      "et": "pettus"
+    },
+    "kiire": {
+      "et": "kiirustamine"
+    },
+    "tietojenkalastelu": {
+      "et": "andmepüük"
+    },
+    "asiakaspalvelu": {
+      "et": "klienditeenindus"
+    },
+    "aito": {
+      "et": "ehtne"
+    },
+    "sivusto": {
+      "et": "veebisait"
+    },
+    "henkilötieto": {
+      "et": "isikuandmed"
+    },
+    "rekisterinpitäjä": {
+      "et": "vastutav töötleja"
+    },
+    "määräaika": {
+      "et": "tähtaeg"
+    },
+    "tietosuojavaltuutettu": {
+      "et": "andmekaitsevolinik",
+      "keepFinnish": true
+    },
+    "kieltäytyä": {
+      "et": "keelduma"
+    }
+  }
+}

@@ -408,6 +408,13 @@
     <string name="lesson_thai_missing">این بخش توضیح تایلندی ندارد. آن را به زبان مطالعه بخوانید.</string>
     <string name="vocabulary_meaning_thai">معنا به تایلندی</string>
     <string name="vocabulary_thai">تایلندی: %1$s</string>
+    <string name="language_estonian">eesti · استونیایی</string>
+    <string name="explanation_also_estonian">به استونیایی هم</string>
+    <string name="explanation_estonian_title">توضیح به استونیایی</string>
+    <string name="explanation_missing_estonian">این سؤال توضیح استونیایی ندارد. توضیح را به زبان مطالعه بخوانید.</string>
+    <string name="lesson_estonian_missing">این بخش توضیح استونیایی ندارد. آن را به زبان مطالعه بخوانید.</string>
+    <string name="vocabulary_meaning_estonian">معنا به استونیایی</string>
+    <string name="vocabulary_estonian">استونیایی: %1$s</string>
     <string name="onboarding_language_title">زبان را انتخاب کنید</string>
     <string name="onboarding_language_note">منوها و راهنماها به این زبان نمایش داده می‌شوند. بعداً می‌توانید آن را در تنظیمات تغییر دهید.</string>
     <string name="onboarding_study_title">امتحان به فنلندی یا سویدنی است</string>
@@ -462,4 +469,8 @@
     <string name="recap_tile_streak">روزهای پیاپی</string>
     <string name="recap_week">این هفته</string>
     <string name="home_path">مسیر موضوع‌ها</string>
+    <string name="test_info_title">دربارهٔ آزمون تابعیت</string>
+    <string name="test_info_body">به گفتهٔ ادارهٔ مهاجرت فنلاند (بررسی‌شده در 10.11.2026):\n• آزمون برای افراد ۱۸ تا ۶۴ ساله‌ای است که در 1.3.2027 یا پس از آن درخواست تابعیت می‌دهند.\n• آزمون به‌صورت الکترونیکی در جلسهٔ آزمون و به زبان فنلاندی یا سوئدی برگزار می‌شود. سؤال‌های آن چندگزینه‌ای است و هزینه دارد.\n• سؤال‌ها بر پایهٔ مطالب آموزشی ادارهٔ مهاجرت است که در آغاز سال ۲۰۲۷ منتشر می‌شود.\n• دیپلم پایان دبیرستان (ylioppilastutkinto) یا مدرک دانشگاهی که در فنلاند به زبان فنلاندی یا سوئدی گرفته شده نیز این شرط را برآورده می‌کند.\nاطلاعات به‌روز را از ادارهٔ مهاجرت بررسی کنید. این برنامه رسمی نیست.</string>
+    <string name="test_info_link">صفحهٔ ادارهٔ مهاجرت</string>
+    <string name="test_info_url">https://migri.fi/en/faq-finnish-citizenship</string>
 </resources>

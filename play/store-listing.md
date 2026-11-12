@@ -10,7 +10,9 @@ Keep the "unofficial" disclaimer at the very top of every full description and l
 
 ## Suomi (fi-FI)
 
-**Sovelluksen nimi** (≤ 30): Kansalaisuuskoe – harjoittele
+**Sovelluksen nimi** (≤ 30): Kansalaisuuskoe – treeni
+
+(Changed Nov 2026 from "Kansalaisuuskoe – harjoittele", which was one letter away from the top competitor's "Kansalaisuuskoe – harjoittelu". Play's metadata policy bans words like "ilmainen"/"free" in titles, so keep them in the short description only.)
 
 **Lyhyt kuvaus** (≤ 80): Harjoittele kansalaisuuskoetta varten muutama minuutti päivässä. Ilmainen.
 
@@ -34,7 +36,7 @@ TESTAA ITSESI
 Harjoituskokeessa on 20, 30 tai 40 kysymystä, ja voit halutessasi lisätä aikarajan. Tulos ja selitykset näytetään lopuksi. Näin harjoittelet kansalaisuuskoetta varten omassa tahdissasi. Koe on oma harjoituksesi: se ei ole virallinen kansalaisuuskoe eikä ennusta sen läpäisyä.
 
 OMALLA KIELELLÄSI
-Harjoittelet suomeksi tai ruotsiksi, mutta valikot ja selitykset saa myös englanniksi, venäjäksi, arabiaksi, persiaksi (dari), somaliksi, ukrainaksi, turkiksi ja thaiksi. Venäjänkieliset tekstit on tarkistanut ihminen; muut tukikielet ovat konekäännöksiä, ja sovellus merkitsee ne sellaisiksi.
+Harjoittelet suomeksi tai ruotsiksi, mutta valikot ja selitykset saa myös englanniksi, venäjäksi, arabiaksi, persiaksi (dari), somaliksi, ukrainaksi, turkiksi, thaiksi ja viroksi. Venäjänkieliset tekstit on tarkistanut ihminen; muut tukikielet ovat konekäännöksiä, ja sovellus merkitsee ne sellaisiksi.
 
 • Kuuntele kysymykset ja selitykset ääneen
 • Sanasto suomeksi, ruotsiksi ja englanniksi
@@ -66,7 +68,9 @@ Tarkista ajankohtaiset tiedot aina virallisista lähteistä. Sovellus ei ennusta
 
 ## Svenska (sv-SE)
 
-**Appens namn** (≤ 30): Medborgarskapsprov – öva
+**Appens namn** (≤ 30): Öva medborgarskapsprov Finland
+
+(Changed Nov 2026: "Medborgarskapsprov – öva" did not say Finland and ranked among apps for Sweden's test.)
 
 **Kort beskrivning** (≤ 80): Öva inför medborgarskapsprovet några minuter om dagen. Gratis och inofficiell.
 
@@ -90,7 +94,7 @@ TESTA DIG SJÄLV
 Övningsprovet har 20, 30 eller 40 frågor, och du kan lägga till en tidsgräns om du vill. Resultatet och förklaringarna visas på slutet. Så övar du inför medborgarskapsprovet i din egen takt. Provet är din egen övning: det är inte det officiella medborgarskapsprovet och förutsäger inte om du klarar det.
 
 PÅ DITT EGET SPRÅK
-Du övar på svenska eller finska, men menyer och förklaringar finns också på engelska, ryska, arabiska, persiska (dari), somaliska, ukrainska, turkiska och thai. De ryska texterna är granskade av en människa; de andra stödspråken är maskinöversättningar, och appen märker dem som sådana.
+Du övar på svenska eller finska, men menyer och förklaringar finns också på engelska, ryska, arabiska, persiska (dari), somaliska, ukrainska, turkiska, thai och estniska. De ryska texterna är granskade av en människa; de andra stödspråken är maskinöversättningar, och appen märker dem som sådana.
 
 • Lyssna på frågor och förklaringar med uppläsning
 • Ordlista på svenska, finska och engelska
@@ -146,7 +150,7 @@ TEST YOURSELF
 The practice test has 20, 30 or 40 questions, with an optional time limit. You see your result and the explanations at the end, so you can practise for the citizenship test at your own pace. It is your own practice: it is not the official citizenship test and does not predict whether you will pass it.
 
 IN YOUR OWN LANGUAGE
-You practise in Finnish or Swedish, and menus and explanations are also available in English, Russian, Arabic, Persian (Dari), Somali, Ukrainian, Turkish and Thai. The Russian texts have been checked by a person; the other support languages are machine translations, and the app labels them as such.
+You practise in Finnish or Swedish, and menus and explanations are also available in English, Russian, Arabic, Persian (Dari), Somali, Ukrainian, Turkish, Thai and Estonian. The Russian texts have been checked by a person; the other support languages are machine translations, and the app labels them as such.
 
 • Listen to questions and explanations read aloud
 • Vocabulary in Finnish, Swedish and English
@@ -176,19 +180,25 @@ Every question and lesson links to an official source with the date it was check
 
 Always check current information in the official sources. The app does not predict whether you will pass.
 
-## Support-language listings (drafts for release 20 — not yet in Play Console)
+## Support-language listings
 
-These describe version 0.20, so publish them only together with that release, never on top of 0.19, which has no support languages. Each keeps the disclaimer first and the same complete 18-source list as the English listing (re-run the source check before submitting). Only the Russian app text has been checked by a person; the other listings state that their explanations are machine translations, because the app labels them that way. Every draft below was written by Claude and should be read by a native speaker before it is published. Somali does not appear in Play's store-listing language lists, so it may not be selectable; without it, Somali users see the English listing.
+The ru, ar, fa, uk, tr and th listings were sent for Play review on 10 Nov 2026 (Somali is not a Play listing language). The fi/sv/en descriptions above name Estonian as a support language: paste them into Console together with the release that adds Estonian, never before.
+
+### Notes from before publication
+
+These describe version 0.20 and later, which is live. Until they are added, Play shows these users a machine translation of the Finnish listing (in Russian it called the app "Citizen Training" and the streak "трубка"). Each title and short description uses the phrase people search for in that language ("test on Finnish citizenship"), and the description repeats it 2–3 times next to a practice word. Each keeps the disclaimer first and the same complete 18-source list as the English listing (re-run the source check before submitting). Only the Russian app text has been checked by a person; the other listings state that their explanations are machine translations, because the app labels them that way. Every draft below was written by Claude and should be read by a native speaker before it is published. Somali does not appear in Play's store-listing language lists, so it may not be selectable; without it, Somali users see the English listing.
 
 ### Русский (ru-RU)
 
-**Краткое описание** (≤ 80): Изучайте основы финского общества. Неофициальное учебное приложение.
+**Название** (≤ 30): Тест на гражданство Финляндии
+
+**Краткое описание** (≤ 80): Подготовка к тесту на гражданство Финляндии. Неофициальный тренажёр.
 
 **Описание:**
 
 НЕОФИЦИАЛЬНОЕ УЧЕБНОЕ ПРИЛОЖЕНИЕ. Kansalaistreeni не является государственной услугой и не представляет никакой орган власти. Приложение не связано с Миграционной службой Финляндии (Migri) или другими ведомствами. Вопросы составлены для приложения как упражнения, это не официальные экзаменационные вопросы.
 
-Kansalaistreeni помогает изучать основы финского общества. Вопросы всегда на финском или шведском языке, как на экзамене, а меню, объяснения и словарь доступны и на русском.
+Готовитесь к тесту на гражданство Финляндии (kansalaisuuskoe)? Kansalaistreeni помогает изучать основы финского общества несколько минут в день. Вопросы всегда на финском или шведском языке, как на экзамене, а меню, объяснения и словарь доступны и на русском.
 
 В приложении восемь тем: демократия и принятие решений, основные права и права человека, равноправие, законы в повседневной жизни, история Финляндии, культура и языки, безопасность и цифровые услуги. В каждой теме есть короткий текст для чтения и 25 вопросов на каждом языке.
 
@@ -197,7 +207,7 @@ Kansalaistreeni помогает изучать основы финского о
 • Словарь: финский, шведский, английский и русский
 • Повторение возвращает вопросы в нужное время; можно включить ежедневное напоминание
 • Чтение вслух голосом вашего телефона
-• Пробный тест, который не предсказывает результат экзамена
+• Пробный тест из 20, 30 или 40 вопросов для подготовки к тесту на гражданство; он не предсказывает результат экзамена
 • Работает без интернета; без учётной записи, рекламы и отслеживания
 
 ОФИЦИАЛЬНЫЕ ИСТОЧНИКИ
@@ -225,13 +235,15 @@ Kansalaistreeni помогает изучать основы финского о
 
 ### العربية (ar)
 
-**وصف قصير** (≤ 80): تدرّب على أساسيات المجتمع الفنلندي. تطبيق تدريبي غير رسمي.
+**اسم التطبيق** (≤ 30): تدريب اختبار الجنسية الفنلندية
+
+**وصف قصير** (≤ 80): استعد لاختبار الجنسية الفنلندية. تطبيق تدريبي غير رسمي.
 
 **الوصف:**
 
 تطبيق تدريبي غير رسمي. ‏Kansalaistreeni ليس خدمة حكومية ولا يمثّل أي جهة حكومية. لا علاقة له بدائرة الهجرة الفنلندية (Migri) أو بأي سلطة أخرى. الأسئلة تمارين كُتبت لهذا التطبيق، وليست أسئلة امتحان رسمية.
 
-يساعدك Kansalaistreeni على التدرّب على أساسيات المجتمع الفنلندي. الأسئلة دائماً باللغة الفنلندية أو السويدية كما في الامتحان، أما القوائم والشروح والمفردات فمتاحة أيضاً بالعربية. الشروح العربية ترجمة آلية، ويشير التطبيق إلى ذلك حتى يراجعها متحدث أصلي.
+هل تستعد لاختبار الجنسية الفنلندية (kansalaisuuskoe)؟ يساعدك Kansalaistreeni على التدرّب على أساسيات المجتمع الفنلندي بضع دقائق يومياً. الأسئلة دائماً باللغة الفنلندية أو السويدية كما في الامتحان، أما القوائم والشروح والمفردات فمتاحة أيضاً بالعربية. الشروح العربية ترجمة آلية، ويشير التطبيق إلى ذلك حتى يراجعها متحدث أصلي.
 
 في التطبيق ثمانية مواضيع: الديمقراطية واتخاذ القرار، والحقوق الأساسية وحقوق الإنسان، والمساواة، والقوانين في الحياة اليومية، وتاريخ فنلندا، والثقافة واللغات، والسلامة، والخدمات الرقمية. لكل موضوع نص قصير للقراءة و25 سؤالاً بكل لغة.
 
@@ -240,7 +252,7 @@ Kansalaistreeni помогает изучать основы финского о
 • مفردات بالفنلندية والسويدية والإنجليزية والعربية
 • المراجعة تعيد الأسئلة في الوقت المناسب، ويمكن تفعيل تذكير يومي
 • قراءة بصوت عالٍ بصوت هاتفك
-• اختبار تدريبي لا يتنبأ بنجاحك
+• اختبار تدريبي من 20 أو 30 أو 40 سؤالاً للاستعداد لاختبار الجنسية، لا يتنبأ بنجاحك
 • يعمل دون إنترنت، دون حساب أو إعلانات أو تتبّع
 
 المصادر الرسمية
@@ -268,13 +280,15 @@ Kansalaistreeni помогает изучать основы финского о
 
 ### فارسی (fa — or fa-AF for Afghanistan)
 
-**توضیح کوتاه** (≤ 80): مبانی جامعهٔ فنلاند را تمرین کنید. یک برنامهٔ تمرینی غیررسمی.
+**نام برنامه** (≤ 30): تمرین آزمون تابعیت فنلاند
+
+**توضیح کوتاه** (≤ 80): برای آزمون تابعیت فنلاند آماده شوید. یک برنامهٔ تمرینی غیررسمی.
 
 **توضیحات:**
 
 برنامهٔ تمرینی غیررسمی. ‏Kansalaistreeni خدمت دولتی نیست و نمایندهٔ هیچ نهاد دولتی نیست. این برنامه با ادارهٔ مهاجرت فنلاند (Migri) یا هیچ مرجع دیگری ارتباطی ندارد. سؤال‌ها تمرین‌هایی هستند که برای این برنامه نوشته شده‌اند، نه سؤال‌های رسمی آزمون.
 
-‏Kansalaistreeni به شما کمک می‌کند مبانی جامعهٔ فنلاند را تمرین کنید. سؤال‌ها مانند آزمون همیشه به فنلاندی یا سوئدی هستند و منوها، توضیحات و واژه‌نامه به فارسی نیز در دسترس است. توضیحات فارسی ترجمهٔ ماشینی هستند و برنامه تا زمانی که یک گویشور بومی آن‌ها را بررسی کند، این را نشان می‌دهد.
+برای آزمون تابعیت فنلاند (kansalaisuuskoe) آماده می‌شوید؟ ‏Kansalaistreeni به شما کمک می‌کند هر روز چند دقیقه مبانی جامعهٔ فنلاند را تمرین کنید. سؤال‌ها مانند آزمون همیشه به فنلاندی یا سوئدی هستند و منوها، توضیحات و واژه‌نامه به فارسی نیز در دسترس است. توضیحات فارسی ترجمهٔ ماشینی هستند و برنامه تا زمانی که یک گویشور بومی آن‌ها را بررسی کند، این را نشان می‌دهد.
 
 برنامه هشت موضوع دارد: دموکراسی و تصمیم‌گیری، حقوق بنیادین و حقوق بشر، برابری، قانون در زندگی روزمره، تاریخ فنلاند، فرهنگ و زبان‌ها، ایمنی، و خدمات دیجیتال. هر موضوع یک متن کوتاه برای خواندن و ۲۵ سؤال به هر زبان دارد.
 
@@ -283,7 +297,7 @@ Kansalaistreeni помогает изучать основы финского о
 • واژه‌نامه به فنلاندی، سوئدی، انگلیسی و فارسی
 • مرور، سؤال‌ها را در زمان مناسب برمی‌گرداند؛ یادآوری روزانه را می‌توانید روشن کنید
 • خواندن با صدا با صدای خود گوشی
-• آزمون تمرینی که قبولی را پیش‌بینی نمی‌کند
+• آزمون تمرینی ۲۰، ۳۰ یا ۴۰ سؤالی برای آمادگی در آزمون تابعیت، که قبولی را پیش‌بینی نمی‌کند
 • بدون اینترنت کار می‌کند؛ بدون حساب کاربری، تبلیغات یا ردیابی
 
 منابع رسمی
@@ -311,13 +325,15 @@ Kansalaistreeni помогает изучать основы финского о
 
 ### Soomaali (so — check that Play offers it)
 
-**Sharaxaad gaaban** (≤ 80): Ku tababaro aasaaska bulshada Finland. App tababar oo aan rasmi ahayn.
+**Magaca app-ka** (≤ 30): Imtixaanka Dhalashada Finland
+
+**Sharaxaad gaaban** (≤ 80): Isu diyaari imtixaanka dhalashada Finland. App tababar oo aan rasmi ahayn.
 
 **Sharaxaad:**
 
 APP TABABAR OO AAN RASMI AHAYN. Kansalaistreeni ma aha adeeg dowladeed mana matalo hay'ad dowladeed. Xiriir lama laha Adeegga Socdaalka Finland (Migri) ama hay'ad kale. Su'aaluhu waa layliyo loo qoray app-ka, ma aha su'aalaha imtixaanka rasmiga ah.
 
-Kansalaistreeni wuxuu kaa caawiyaa inaad ku tababarato aasaaska bulshada Finland. Su'aaluhu had iyo jeer waa Finnish ama Swedish, sida imtixaanka, laakiin liisaska, sharaxaadaha iyo ereyada waxaa sidoo kale lagu helaa Soomaali. Sharaxaadaha Soomaaliga ah waa tarjumaad mashiin, app-kuna wuu calaamadeeyaa ilaa qof afkaas ku hadla uu hubiyo.
+Ma isu diyaarinaysaa imtixaanka dhalashada Finland (kansalaisuuskoe)? Kansalaistreeni wuxuu kaa caawiyaa inaad dhowr daqiiqo maalin kasta ku tababarato aasaaska bulshada Finland. Su'aaluhu had iyo jeer waa Finnish ama Swedish, sida imtixaanka, laakiin liisaska, sharaxaadaha iyo ereyada waxaa sidoo kale lagu helaa Soomaali. Sharaxaadaha Soomaaliga ah waa tarjumaad mashiin, app-kuna wuu calaamadeeyaa ilaa qof afkaas ku hadla uu hubiyo.
 
 App-ku wuxuu leeyahay siddeed mawduuc: dimuqraadiyadda iyo go'aan qaadashada, xuquuqda aasaasiga ah iyo xuquuqda aadanaha, sinnaanta, sharciyada nolol maalmeedka, taariikhda Finland, dhaqanka iyo luqadaha, badbaadada, iyo adeegyada dijitaalka ah. Mawduuc kastaa wuxuu leeyahay qoraal gaaban iyo 25 su'aalood luqad kasta.
 
@@ -326,7 +342,7 @@ App-ku wuxuu leeyahay siddeed mawduuc: dimuqraadiyadda iyo go'aan qaadashada, xu
 • Ereyo Finnish, Swedish, Ingiriis iyo Soomaali
 • Dib-u-eegistu su'aalaha waqtiga saxda ah ayay soo celisaa; xusuusin maalinle ah ayaad shidi kartaa
 • Kor u akhrin codka taleefankaaga
-• Imtixaan tababar oo aan saadaalin inaad gudbayso
+• Imtixaan tababar oo 20, 30 ama 40 su'aalood ah oo loogu diyaar garoobo imtixaanka dhalashada; ma saadaaliyo inaad gudbayso
 • Wuxuu shaqeeyaa internet la'aan; akoon, xayeysiis iyo raadraac midna ma leh
 
 ILAHA RASMIGA AH
@@ -354,13 +370,15 @@ Had iyo jeer ka hubi macluumaadka cusub ilaha rasmiga ah. App-ku ma saadaaliyo i
 
 ### Українська (uk)
 
-**Короткий опис** (≤ 80): Вивчайте основи фінського суспільства. Неофіційний навчальний застосунок.
+**Назва** (≤ 30): Тест на громадянство Фінляндії
+
+**Короткий опис** (≤ 80): Підготовка до тесту на громадянство Фінляндії. Неофіційний тренажер.
 
 **Опис:**
 
 НЕОФІЦІЙНИЙ НАВЧАЛЬНИЙ ЗАСТОСУНОК. Kansalaistreeni не є державною послугою і не представляє жодного органу влади. Застосунок не пов'язаний з Міграційною службою Фінляндії (Migri) чи іншими відомствами. Питання складені для застосунку як вправи, це не офіційні екзаменаційні питання.
 
-Kansalaistreeni допомагає вивчати основи фінського суспільства. Питання завжди фінською або шведською, як на іспиті, а меню, пояснення та словник доступні й українською. Українські пояснення — машинний переклад, і застосунок позначає це, доки їх не перевірить носій мови.
+Готуєтеся до тесту на громадянство Фінляндії (kansalaisuuskoe)? Kansalaistreeni допомагає вивчати основи фінського суспільства кілька хвилин на день. Питання завжди фінською або шведською, як на іспиті, а меню, пояснення та словник доступні й українською. Українські пояснення — машинний переклад, і застосунок позначає це, доки їх не перевірить носій мови.
 
 У застосунку вісім тем: демократія та ухвалення рішень, основні права й права людини, рівність, закони в повсякденному житті, історія Фінляндії, культура й мови, безпека та цифрові послуги. Кожна тема має короткий текст для читання і 25 питань кожною мовою.
 
@@ -369,7 +387,7 @@ Kansalaistreeni допомагає вивчати основи фінськог�
 • Словник: фінська, шведська, англійська та українська
 • Повторення повертає питання в потрібний час; можна ввімкнути щоденне нагадування
 • Читання вголос голосом вашого телефона
-• Пробний тест, який не передбачає результату іспиту
+• Пробний тест із 20, 30 або 40 питань для підготовки до тесту на громадянство; він не передбачає результату іспиту
 • Працює без інтернету; без облікового запису, реклами й відстеження
 
 ОФІЦІЙНІ ДЖЕРЕЛА
@@ -397,13 +415,15 @@ Kansalaistreeni допомагає вивчати основи фінськог�
 
 ### Türkçe (tr-TR)
 
-**Kısa açıklama** (≤ 80): Fin toplumunun temellerini çalışın. Resmî olmayan bir alıştırma uygulaması.
+**Uygulama adı** (≤ 30): Finlandiya Vatandaşlık Sınavı
+
+**Kısa açıklama** (≤ 80): Finlandiya vatandaşlık sınavına hazırlanın. Resmî olmayan alıştırma uygulaması.
 
 **Açıklama:**
 
 RESMÎ OLMAYAN ALIŞTIRMA UYGULAMASI. Kansalaistreeni bir devlet hizmeti değildir ve hiçbir devlet kurumunu temsil etmez. Finlandiya Göç İdaresi (Migri) veya başka bir kurumla bağlantısı yoktur. Sorular uygulama için yazılmış alıştırmalardır, resmî sınav soruları değildir.
 
-Kansalaistreeni, Fin toplumunun temellerini çalışmanıza yardımcı olur. Sorular sınavda olduğu gibi her zaman Fince veya İsveççedir; menüler, açıklamalar ve sözlük Türkçe olarak da sunulur. Türkçe açıklamalar makine çevirisidir ve bir anadil konuşuru kontrol edene kadar uygulamada böyle belirtilir.
+Finlandiya vatandaşlık sınavına (kansalaisuuskoe) mı hazırlanıyorsunuz? Kansalaistreeni, Fin toplumunun temellerini günde birkaç dakikada çalışmanıza yardımcı olur. Sorular sınavda olduğu gibi her zaman Fince veya İsveççedir; menüler, açıklamalar ve sözlük Türkçe olarak da sunulur. Türkçe açıklamalar makine çevirisidir ve bir anadil konuşuru kontrol edene kadar uygulamada böyle belirtilir.
 
 Uygulamada sekiz konu vardır: demokrasi ve karar alma, temel haklar ve insan hakları, eşitlik, gündelik hayatta yasalar, Finlandiya tarihi, kültür ve diller, güvenlik ve dijital hizmetler. Her konuda kısa bir okuma metni ve her dilde 25 soru bulunur.
 
@@ -412,7 +432,7 @@ Uygulamada sekiz konu vardır: demokrasi ve karar alma, temel haklar ve insan ha
 • Fince, İsveççe, İngilizce ve Türkçe sözlük
 • Tekrar, soruları doğru zamanda geri getirir; isteğe bağlı günlük hatırlatma
 • Telefonunuzun sesiyle sesli okuma
-• Sınavı geçip geçmeyeceğinizi tahmin etmeyen bir deneme sınavı
+• Vatandaşlık sınavına hazırlık için 20, 30 veya 40 soruluk bir deneme sınavı; sınavı geçip geçmeyeceğinizi tahmin etmez
 • İnternetsiz çalışır; hesap, reklam veya takip yok
 
 RESMÎ KAYNAKLAR
@@ -440,13 +460,15 @@ Güncel bilgileri her zaman resmî kaynaklardan kontrol edin. Uygulama sınavı 
 
 ### ไทย (th)
 
-**คำอธิบายสั้น** (≤ 80): ฝึกความรู้พื้นฐานเกี่ยวกับสังคมฟินแลนด์ แอปฝึกที่ไม่เป็นทางการ
+**ชื่อแอป** (≤ 30): ฝึกสอบสัญชาติฟินแลนด์
+
+**คำอธิบายสั้น** (≤ 80): เตรียมสอบสัญชาติฟินแลนด์ทุกวัน แอปฝึกที่ไม่เป็นทางการ
 
 **คำอธิบาย:**
 
 แอปฝึกที่ไม่เป็นทางการ Kansalaistreeni ไม่ใช่บริการของรัฐและไม่ได้เป็นตัวแทนของหน่วยงานรัฐใด ไม่มีความเกี่ยวข้องกับสำนักงานตรวจคนเข้าเมืองฟินแลนด์ (Migri) หรือหน่วยงานอื่น คำถามเป็นแบบฝึกหัดที่เขียนขึ้นสำหรับแอปนี้ ไม่ใช่ข้อสอบจริง
 
-Kansalaistreeni ช่วยให้คุณฝึกความรู้พื้นฐานเกี่ยวกับสังคมฟินแลนด์ คำถามเป็นภาษาฟินแลนด์หรือภาษาสวีเดนเสมอเหมือนในการสอบ ส่วนเมนู คำอธิบาย และคำศัพท์มีภาษาไทยด้วย คำอธิบายภาษาไทยเป็นการแปลด้วยเครื่อง และแอปจะแสดงไว้จนกว่าเจ้าของภาษาจะตรวจสอบ
+กำลังเตรียมสอบสัญชาติฟินแลนด์ (kansalaisuuskoe) อยู่หรือไม่ Kansalaistreeni ช่วยให้คุณฝึกความรู้พื้นฐานเกี่ยวกับสังคมฟินแลนด์วันละไม่กี่นาที คำถามเป็นภาษาฟินแลนด์หรือภาษาสวีเดนเสมอเหมือนในการสอบ ส่วนเมนู คำอธิบาย และคำศัพท์มีภาษาไทยด้วย คำอธิบายภาษาไทยเป็นการแปลด้วยเครื่อง และแอปจะแสดงไว้จนกว่าเจ้าของภาษาจะตรวจสอบ
 
 แอปมีแปดหัวข้อ ได้แก่ ประชาธิปไตยและการตัดสินใจ สิทธิขั้นพื้นฐานและสิทธิมนุษยชน ความเท่าเทียม กฎหมายในชีวิตประจำวัน ประวัติศาสตร์ฟินแลนด์ วัฒนธรรมและภาษา ความปลอดภัย และบริการดิจิทัล แต่ละหัวข้อมีบทอ่านสั้นและคำถาม 25 ข้อในแต่ละภาษา
 
@@ -455,7 +477,7 @@ Kansalaistreeni ช่วยให้คุณฝึกความรู้พ�
 • คำศัพท์ภาษาฟินแลนด์ สวีเดน อังกฤษ และไทย
 • การทบทวนนำคำถามกลับมาในเวลาที่เหมาะสม และเปิดการแจ้งเตือนรายวันได้
 • อ่านออกเสียงด้วยเสียงของโทรศัพท์คุณ
-• แบบทดสอบฝึกหัดที่ไม่ทำนายว่าคุณจะสอบผ่าน
+• แบบทดสอบฝึกหัด 20, 30 หรือ 40 ข้อเพื่อเตรียมสอบสัญชาติ ซึ่งไม่ทำนายว่าคุณจะสอบผ่าน
 • ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต ไม่มีบัญชี โฆษณา หรือการติดตาม
 
 แหล่งข้อมูลทางการ
@@ -480,6 +502,53 @@ Kansalaistreeni ช่วยให้คุณฝึกความรู้พ�
 • บริการกู้ภัย: https://pelastustoimi.fi
 
 ตรวจสอบข้อมูลล่าสุดจากแหล่งข้อมูลทางการเสมอ แอปไม่ได้ทำนายว่าคุณจะสอบผ่านหรือไม่
+
+### Eesti (et-EE — draft for the Estonian release, not yet in Play Console)
+
+Publish only once a release with Estonian support (0.22 or later) is live.
+
+**Rakenduse nimi** (≤ 30): Soome kodakondsuseksam
+
+**Lühikirjeldus** (≤ 80): Valmistu Soome kodakondsuseksamiks. Mitteametlik harjutusrakendus.
+
+**Kirjeldus:**
+
+MITTEAMETLIK HARJUTUSRAKENDUS. Kansalaistreeni ei ole riiklik teenus ega esinda ühtegi ametiasutust. Rakendus ei ole seotud Soome Migratsiooniametiga (Migri) ega teiste asutustega. Küsimused on rakenduse jaoks koostatud harjutused, mitte ametliku eksami küsimused.
+
+Kas valmistud Soome kodakondsuseksamiks (kansalaisuuskoe)? Kansalaistreeni aitab õppida Soome ühiskonna põhitõdesid mõne minutiga päevas. Küsimused on alati soome või rootsi keeles, nagu eksamil, kuid menüüd, selgitused ja sõnavara on saadaval ka eesti keeles. Eestikeelsed selgitused on masintõlge ja rakendus märgib selle, kuni emakeelne kõneleja on need üle vaadanud.
+
+Rakenduses on kaheksa teemat: demokraatia ja otsustamine, põhiõigused ja inimõigused, võrdsus, seadused igapäevaelus, Soome ajalugu, kultuur ja keeled, turvalisus ning digitaalsed teenused. Igas teemas on lühike lugemistekst ja 25 küsimust kummaski keeles.
+
+• Valikvastustega küsimused ja õige/vale küsimused
+• Selgitus igale vastusele, ka lihtsas soome keeles ja eesti keeles
+• Sõnavara soome, rootsi, inglise ja eesti keeles
+• Kordamine toob küsimused tagasi õigel ajal; soovi korral igapäevane meeldetuletus
+• Ettelugemine telefoni enda häälega
+• 20, 30 või 40 küsimusega harjutuskatse kodakondsuseksamiks valmistumiseks; see ei ennusta eksami tulemust
+• Töötab ilma internetita; kontot, reklaame ega jälgimist ei ole
+
+AMETLIKUD ALLIKAD
+Igal küsimusel ja õppetunnil on link ametlikule allikale ja kontrollimise kuupäev. Rakendus kasutab ainult neid allikaid:
+• InfoFinland: https://www.infofinland.fi
+• Finlex, õigusaktid: https://www.finlex.fi
+• Suomi.fi: https://www.suomi.fi
+• Soome valitsus: https://valtioneuvosto.fi
+• Välisministeerium: https://um.fi/frontpage
+• Soome parlament: https://www.eduskunta.fi/en
+• Migratsiooniamet, kodakondsuse KKK: https://migri.fi/en/faq-finnish-citizenship
+• Soolise võrdõiguslikkuse volinik: https://tasa-arvo.fi
+• Võrdse kohtlemise volinik: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
+• Vabariigi president: https://www.presidentti.fi
+• Digi- ja rahvastikuandmete amet: https://dvv.fi
+• Maksuamet: https://www.vero.fi
+• Kela (sotsiaalkindlustusamet): https://www.kela.fi
+• Kanta: https://www.kanta.fi
+• Andmekaitsevolinik: https://tietosuoja.fi
+• Politsei: https://poliisi.fi
+• Häirekeskus: https://112.fi
+• Päästeteenistus: https://pelastustoimi.fi
+
+Kontrolli alati ajakohast teavet ametlikest allikatest. Rakendus ei ennusta, kas sooritad eksami.
 
 ## Graphics
 

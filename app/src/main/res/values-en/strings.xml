@@ -408,6 +408,13 @@
     <string name="lesson_thai_missing">This section has no Thai explanation. Read it in your study language.</string>
     <string name="vocabulary_meaning_thai">Meaning in Thai</string>
     <string name="vocabulary_thai">Thai: %1$s</string>
+    <string name="language_estonian">eesti · Estonian</string>
+    <string name="explanation_also_estonian">Also in Estonian</string>
+    <string name="explanation_estonian_title">Explanation in Estonian</string>
+    <string name="explanation_missing_estonian">This question has no Estonian explanation. Read the explanation in your study language.</string>
+    <string name="lesson_estonian_missing">This section has no Estonian explanation. Read it in your study language.</string>
+    <string name="vocabulary_meaning_estonian">Meaning in Estonian</string>
+    <string name="vocabulary_estonian">Estonian: %1$s</string>
     <string name="onboarding_language_title">Choose your language</string>
     <string name="onboarding_language_note">Menus and guidance appear in this language. You can change it later in Settings.</string>
     <string name="onboarding_study_title">The test is in Finnish or Swedish</string>
@@ -462,4 +469,8 @@
     <string name="recap_tile_streak">Streak</string>
     <string name="recap_week">This week</string>
     <string name="home_path">Topic path</string>
+    <string name="test_info_title">About the citizenship test</string>
+    <string name="test_info_body">According to the Finnish Immigration Service (checked 10 Nov 2026):\n• The test applies to people aged 18–64 who apply for citizenship on or after 1 March 2027.\n• It is taken electronically at a test session, in Finnish or Swedish. It has multiple-choice questions and there is a fee.\n• The questions are based on study material from the Finnish Immigration Service, to be published at the turn of 2026/2027.\n• A Finnish- or Swedish-language matriculation examination or higher education degree completed in Finland also meets the requirement.\nCheck current information with the Finnish Immigration Service. This app is not official.</string>
+    <string name="test_info_link">Finnish Immigration Service page</string>
+    <string name="test_info_url">https://migri.fi/en/faq-finnish-citizenship</string>
 </resources>

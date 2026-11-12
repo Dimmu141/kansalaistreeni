@@ -44,7 +44,7 @@ import java.time.format.FormatStyle
 
 @Composable
 fun SettingsScreen(state: AppUiState, model: AppViewModel, openBackup: () -> Unit, openMaterial: () -> Unit) {
-    // The feedback row appears only when a form URL is configured in strings.xml.
+    // Feedback goes to a form when one is configured in strings.xml, otherwise to the support email.
     val feedbackUrl = stringResource(R.string.feedback_url).takeIf { it.startsWith("https://") }
     Page {
         item { Heading(stringResource(R.string.settings_title), stringResource(R.string.settings_subtitle)) }
@@ -104,11 +104,19 @@ fun SettingsScreen(state: AppUiState, model: AppViewModel, openBackup: () -> Uni
         // About: the permanent home of the full disclaimer after onboarding.
         item { Text(stringResource(R.string.about_title), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() }) }
         item { ContentNotice(state.contentStatus) }
-        feedbackUrl?.let { url ->
-            item {
-                val uri = LocalUriHandler.current
-                OutlinedButton(onClick = { uri.openUri(url) }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text(stringResource(R.string.feedback_send)) }
-            }
+        item { TestInfo() }
+        item {
+            val uri = LocalUriHandler.current
+            val context = LocalContext.current
+            val email = stringResource(R.string.feedback_email)
+            val subject = stringResource(R.string.feedback_subject, BuildConfig.VERSION_NAME)
+            OutlinedButton(onClick = {
+                // A device without a browser or mail app must not crash.
+                runCatching {
+                    if (feedbackUrl != null) uri.openUri(feedbackUrl)
+                    else context.startActivity(feedbackEmailIntent(email, subject))
+                }
+            }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text(stringResource(R.string.feedback_send)) }
         }
         item {
             val uri = LocalUriHandler.current
@@ -119,6 +127,31 @@ fun SettingsScreen(state: AppUiState, model: AppViewModel, openBackup: () -> Uni
         item { Text(stringResource(R.string.version_details, BuildConfig.VERSION_NAME, pluralStringResource(R.plurals.question_count, state.snapshot.questions.size, state.snapshot.questions.size)), style = MaterialTheme.typography.bodySmall) }
     }
 }
+/**
+ * Dated facts about the official test from Migri's published pages, with a link to Migri's
+ * citizenship FAQ (a source already named in the store listing). Recheck the text and date
+ * when Migri publishes the study material.
+ */
+@Composable
+private fun TestInfo() {
+    val uri = LocalUriHandler.current
+    val url = stringResource(R.string.test_info_url)
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(stringResource(R.string.test_info_title), style = MaterialTheme.typography.titleSmall, modifier = Modifier.semantics { heading() })
+        Text(stringResource(R.string.test_info_body), style = MaterialTheme.typography.bodyMedium)
+        OutlinedButton(onClick = { runCatching { uri.openUri(url) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text(stringResource(R.string.test_info_link)) }
+    }
+}
+/**
+ * A mailto: intent with the support address and a subject naming the app version. NEW_TASK is needed
+ * because InterfaceLocale replaces LocalContext with a configuration context, which is not an Activity.
+ */
+internal fun feedbackEmailIntent(email: String, subject: String): android.content.Intent =
+    android.content.Intent(android.content.Intent.ACTION_SENDTO, android.net.Uri.parse("mailto:")).apply {
+        addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+        putExtra(android.content.Intent.EXTRA_EMAIL, arrayOf(email))
+        putExtra(android.content.Intent.EXTRA_SUBJECT, subject)
+    }
 /** One radio row per choice; shared by Settings and first-run onboarding. */
 @Composable
 private fun <T> RadioChoices(options: List<T>, selected: T, choose: (T) -> Unit, label: @Composable (T) -> String) {
@@ -145,7 +178,8 @@ internal fun InterfaceLanguageChoices(selected: InterfaceLanguage, choose: (Inte
             InterfaceLanguage.SOMALI -> R.string.language_somali
             InterfaceLanguage.UKRAINIAN -> R.string.language_ukrainian
             InterfaceLanguage.TURKISH -> R.string.language_turkish
-            InterfaceLanguage.THAI -> R.string.language_thai })
+            InterfaceLanguage.THAI -> R.string.language_thai
+            InterfaceLanguage.ESTONIAN -> R.string.language_estonian })
     }
 
 @Composable

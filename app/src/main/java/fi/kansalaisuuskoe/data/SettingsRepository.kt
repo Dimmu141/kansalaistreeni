@@ -12,7 +12,7 @@ import fi.kansalaisuuskoe.domain.StudyReminder
 private val Context.settingsStore by preferencesDataStore("settings")
 enum class ThemePreference { SYSTEM, LIGHT, DARK }
 enum class InterfaceLanguage(val tag: String) {
-    FINNISH("fi"), SWEDISH("sv"), ENGLISH("en"), RUSSIAN("ru"), ARABIC("ar"), PERSIAN("fa"), SOMALI("so"), UKRAINIAN("uk"), TURKISH("tr"), THAI("th");
+    FINNISH("fi"), SWEDISH("sv"), ENGLISH("en"), RUSSIAN("ru"), ARABIC("ar"), PERSIAN("fa"), SOMALI("so"), UKRAINIAN("uk"), TURKISH("tr"), THAI("th"), ESTONIAN("et");
     companion object {
         /** Without an explicit choice, Swedish study gets a Swedish interface; otherwise Finnish. */
         fun defaultFor(study: StudyLanguage) = if (study == StudyLanguage.SWEDISH) SWEDISH else FINNISH
@@ -24,7 +24,7 @@ enum class InterfaceLanguage(val tag: String) {
  * name, so a new language is a new entry plus its strings in SupportLanguageText.
  */
 enum class ExplanationPreference(val tag: String?) {
-    STUDY_LANGUAGE(null), ALSO_ENGLISH("en"), ALSO_RUSSIAN("ru"), ALSO_ARABIC("ar"), ALSO_PERSIAN("fa"), ALSO_SOMALI("so"), ALSO_UKRAINIAN("uk"), ALSO_TURKISH("tr"), ALSO_THAI("th");
+    STUDY_LANGUAGE(null), ALSO_ENGLISH("en"), ALSO_RUSSIAN("ru"), ALSO_ARABIC("ar"), ALSO_PERSIAN("fa"), ALSO_SOMALI("so"), ALSO_UKRAINIAN("uk"), ALSO_TURKISH("tr"), ALSO_THAI("th"), ALSO_ESTONIAN("et");
     companion object {
         /** First-run default: support in the chosen interface language; Finnish and Swedish need none. */
         fun matching(language: InterfaceLanguage) = entries.firstOrNull { it.tag == language.tag } ?: STUDY_LANGUAGE

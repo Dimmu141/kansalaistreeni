@@ -30,6 +30,8 @@ private val ExplanationPreference.strings get() = when (this) {
         R.string.explanation_missing_turkish, R.string.lesson_turkish_missing, R.string.vocabulary_meaning_turkish, R.string.vocabulary_turkish)
     ExplanationPreference.ALSO_THAI -> SupportStrings(R.string.explanation_also_thai, R.string.explanation_thai_title,
         R.string.explanation_missing_thai, R.string.lesson_thai_missing, R.string.vocabulary_meaning_thai, R.string.vocabulary_thai)
+    ExplanationPreference.ALSO_ESTONIAN -> SupportStrings(R.string.explanation_also_estonian, R.string.explanation_estonian_title,
+        R.string.explanation_missing_estonian, R.string.lesson_estonian_missing, R.string.vocabulary_meaning_estonian, R.string.vocabulary_estonian)
 }
 
 internal val ExplanationPreference.optionLabel get() = strings.option

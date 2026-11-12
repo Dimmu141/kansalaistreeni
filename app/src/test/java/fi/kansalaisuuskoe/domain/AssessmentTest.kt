@@ -24,7 +24,7 @@ class AssessmentTest {
         val statement = q.copy(format = QuestionFormat.TRUE_FALSE)
         val pool = (0..29).map { q.copy(id = "choice-$it", topicId = if (it % 2 == 0) "one" else "two") } +
             (0..29).map { statement.copy(id = "statement-$it", topicId = if (it % 2 == 0) "one" else "two") }
-        val queue = Assessments.queue(pool, "fi", Random(7))
+        val queue = Assessments.queue(pool, "fi", Random(7), ExamProfile("mixed", questionCount = 20, trueFalseShare = 0.3))
         assertEquals(20, queue.size)
         assertEquals(6, queue.count { it.format == QuestionFormat.TRUE_FALSE })
         assertEquals(queue.size, queue.map { it.id }.distinct().size)
@@ -35,9 +35,16 @@ class AssessmentTest {
         val statements = (0..29).map { q.copy(id = "statement-$it", format = QuestionFormat.TRUE_FALSE) }
         assertEquals(20, Assessments.queue(statements, "fi", Random(3)).size)
         val fewStatements = (0..29).map { q.copy(id = "choice-$it") } + statements.take(2)
-        val queue = Assessments.queue(fewStatements, "fi", Random(3))
+        val queue = Assessments.queue(fewStatements, "fi", Random(3), ExamProfile("mixed", questionCount = 20, trueFalseShare = 0.3))
         assertEquals(20, queue.size)
         assertEquals(2, queue.count { it.format == QuestionFormat.TRUE_FALSE })
+    }
+    @Test fun `the default assessment is multiple choice only, like the official test`() {
+        val statement = q.copy(format = QuestionFormat.TRUE_FALSE)
+        val pool = (0..29).map { q.copy(id = "choice-$it") } + (0..29).map { statement.copy(id = "statement-$it") }
+        val queue = Assessments.queue(pool, "fi", Random(11), count = 30)
+        assertEquals(30, queue.size)
+        assertEquals(0, queue.count { it.format == QuestionFormat.TRUE_FALSE })
     }
     @Test fun `queue uses only requested language and handles empty and small material`() {
         val mixed = questions + q.copy(id = "swedish", language = "sv")

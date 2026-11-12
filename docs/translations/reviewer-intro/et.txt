@@ -1,0 +1,17 @@
+KANSALAISTREENI — TÕLKE ÜLEVAATUS
+
+Aitäh, et aitad! Kansalaistreeni on tasuta ja reklaamivaba Androidi rakendus, millega saab harjutada Soome ühiskonna põhitõdesid, näiteks enne kodakondsuseksamit. Rakendus ei ole ametlik ega riiklik teenus. Küsimused on alati soome või rootsi keeles, nagu eksamil. Sinu keel aitab õppijatel mõista selgitusi, sõnu ja menüüsid.
+
+Need tõlked on tehtud masintõlkega ja ükski emakeelne kõneleja ei ole neid veel kontrollinud. Rakendus ütleb seda õppijatele, kuni inimene on teksti üle vaadanud.
+
+MIDA TEHA
+1. Ava fail 1-study-content.csv Excelis või Google Sheetsis ({CONTENT} rida). Igal real on soomekeelne originaal, ingliskeelne versioon ja tõlge sinu keelde. Read on rühmitatud teemade kaupa, nii et võid teha ühe teema korraga või jagada teemasid sõbraga.
+2. Loe tõlge läbi. Kas see on õige, loomulik ja kergesti mõistetav (lihtne igapäevakeel, umbes B1)? Kas see ütleb sama, mis soomekeelne tekst? Pane tähele, et soome ja eesti sõnad võivad sarnaneda, kuid tähendada eri asju.
+3. Kirjuta veergu "OK / Fix" OK või kirjuta Fix ning lisa viimasesse veergu parandatud tekst või kommentaar.
+4. Tee sama failiga 2-app-interface.csv ({INTERFACE} menüü- ja nuputeksti) ning loe läbi 3-store-listing.txt (rakenduse kirjeldus Google Plays). Jäta koodid, nagu %1$s ja %d, muutmata: rakendus asendab need numbrite või sõnadega.
+5. Ametlike nimede puhul kasuta faili 4-glossary.csv sõnu. Kus sõnastik nii ütleb, jäta soomekeelne sõna tõlke järele sulgudesse, sest õppijad näevad eksamil soomekeelset sõna. Ära asenda Soome asutusi Eesti asutustega.
+
+Soome fakte ei pea kontrollima, kuid kui midagi tundub vale, lisa kommentaar. Võid igal ajal lõpetada ja saata selle, mis on tehtud: ka üks teema aitab.
+
+KUI OLED VALMIS
+Saada failid tagasi aadressile {CONTACT}. Palun ütle, kas võime sinu nime ülevaatajana mainida. Projekt on avatud lähtekoodiga, seega oleks nimi avalik. Kui soovid, kirjutame ainult "emakeelne ülevaataja".

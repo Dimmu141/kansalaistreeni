@@ -29,8 +29,12 @@ data class ExamProfile(
 
     companion object {
         const val UNKNOWN_ID = "unknown"
-        /** Practice defaults while the official format is unknown: 20 questions, about 30 % true/false. */
-        val UNKNOWN = ExamProfile(UNKNOWN_ID, questionCount = 20, trueFalseShare = 0.3)
+        /**
+         * Practice defaults while the official format is unknown: 20 questions, multiple choice only.
+         * Migri describes the test as multiple choice (monivalintakysymyksiä, migri.fi/kansalaisuuslain-muutos-2027),
+         * so true/false statements stay in practice but not in the practice assessment.
+         */
+        val UNKNOWN = ExamProfile(UNKNOWN_ID, questionCount = 20, trueFalseShare = 0.0)
         /** The profile the app uses. Replace it only with the published official format. */
         val CURRENT = UNKNOWN
     }

@@ -12,7 +12,7 @@ class ExamProfileTest {
         assertFalse(profile.known)
         assertNull(profile.passThresholdPercent); assertNull(profile.timeLimitMinutes)
         assertNull(profile.passed(result(20, 20)))
-        assertEquals(20, profile.questionCount); assertEquals(0.3, profile.trueFalseShare, 0.0)
+        assertEquals(20, profile.questionCount); assertEquals(0.0, profile.trueFalseShare, 0.0)
     }
     @Test fun `a known pass mark gives a verdict at the threshold`() {
         val profile = ExamProfile("example", questionCount = 40, trueFalseShare = 0.25, passThresholdPercent = 60, timeLimitMinutes = 45)

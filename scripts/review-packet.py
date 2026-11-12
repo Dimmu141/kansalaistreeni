@@ -26,7 +26,7 @@ OUT = ROOT / "build/review-packets"
 INTRO = ROOT / "docs/translations/reviewer-intro"
 LISTING = ROOT / "play/store-listing.md"
 DEFAULT_CONTACT = "dmitry.gurbanov@protonmail.com"
-LANGUAGES = {"ru": "Русский", "ar": "العربية", "fa": "فارسی", "so": "Soomaali", "uk": "Українська", "tr": "Türkçe", "th": "ไทย"}
+LANGUAGES = {"ru": "Русский", "ar": "العربية", "fa": "فارسی", "so": "Soomaali", "uk": "Українська", "tr": "Türkçe", "th": "ไทย", "et": "Eesti"}
 VERDICT, COMMENT = "OK / Fix", "Corrected text or comment"
 
 _spec = importlib.util.spec_from_file_location("verify_translations", ROOT / "scripts/verify-translations.py")
