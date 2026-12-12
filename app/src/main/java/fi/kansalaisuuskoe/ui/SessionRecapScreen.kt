@@ -18,6 +18,7 @@ import androidx.compose.ui.text.font.FontWeight
 import fi.kansalaisuuskoe.R
 import fi.kansalaisuuskoe.data.ExplanationPreference
 import fi.kansalaisuuskoe.domain.Question
+import fi.kansalaisuuskoe.domain.ReviewPrompt
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -99,7 +100,10 @@ internal fun VocabularyList(question: Question) {
 
 @Composable
 internal fun SessionRecapScreen(state: QuestionUiState, easyFinnish: Boolean, explanation: ExplanationPreference, finish: () -> Unit, practiseAgain: (List<String>) -> Unit = {},
-    streak: Int = 0, practiceDays: Set<LocalDate> = emptySet()) {
+    streak: Int = 0, practiceDays: Set<LocalDate> = emptySet(), reviewAskedAt: Long? = null, onReviewRequested: (Long) -> Unit = {}) {
+    state.recap.answers.firstOrNull()?.let { first ->
+        PlayReviewRequest(first.attempt.id, ReviewPrompt.shouldAsk(state.correctCount, state.total, practiceDays.size, reviewAskedAt, System.currentTimeMillis()), onReviewRequested)
+    }
     Page {
         if (state.total > 0) item { RecapScore(state, streak, practiceDays) }
         else item { Heading(stringResource(R.string.practice_no_questions)) }

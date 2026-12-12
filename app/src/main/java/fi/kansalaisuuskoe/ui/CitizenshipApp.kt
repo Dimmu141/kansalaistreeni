@@ -164,7 +164,8 @@ fun CitizenshipApp(state: AppUiState, model: AppViewModel, container: AppContain
                         QuestionScreen(questionState, state.snapshot.topics, state.settings.easyFinnish,
                             questionModel::select, questionModel::submit, questionModel::next,
                             { nav.navigate("home") { popUpTo("home") { inclusive = false }; launchSingleTop = true } }, questionModel::load, state.settings.explanation,
-                            questionModel::toggleMark, streak = state.summary.streak, practiceDays = practiceDays(state.snapshot.attempts)) { ids ->
+                            questionModel::toggleMark, streak = state.summary.streak, practiceDays = practiceDays(state.snapshot.attempts),
+                            reviewAskedAt = state.settings.reviewAskedAt, onReviewRequested = model::reviewAsked) { ids ->
                             // The retry replaces the finished session, so Back returns to where that session started.
                             nav.navigate("study/retry?questionIds=${Uri.encode(PracticeRequest.retryArgument(ids))}") { popUpTo(backStack.destination.id) { inclusive = true } }
                         }

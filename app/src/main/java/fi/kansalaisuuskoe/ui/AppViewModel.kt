@@ -80,6 +80,7 @@ class AppViewModel(
     fun reminderTime(minuteOfDay: Int) = save { preferences.setReminderTime(minuteOfDay) }
     fun readAloud(value: Boolean) = save { preferences.setReadAloud(value) }
     fun slowSpeech(value: Boolean) = save { preferences.setSlowSpeech(value) }
+    fun reviewAsked(at: Long) = save { preferences.setReviewAskedAt(at) }
     private fun save(action: suspend () -> Unit) {
         viewModelScope.launch {
             try { action(); settingsError.value = null }

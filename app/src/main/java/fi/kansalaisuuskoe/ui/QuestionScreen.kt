@@ -37,13 +37,14 @@ fun Modifier.semanticsLabel(label: String) = semantics { contentDescription = la
 
 @Composable
 fun QuestionScreen(state: QuestionUiState, topics: List<Topic>, easyFinnish: Boolean, select: (String) -> Unit, submit: () -> Unit, next: () -> Unit, finish: () -> Unit, retry: () -> Unit, explanation: ExplanationPreference = ExplanationPreference.STUDY_LANGUAGE,
-    toggleMark: () -> Unit = {}, streak: Int = 0, practiceDays: Set<java.time.LocalDate> = emptySet(), practiseAgain: (List<String>) -> Unit = {}) {
+    toggleMark: () -> Unit = {}, streak: Int = 0, practiceDays: Set<java.time.LocalDate> = emptySet(), reviewAskedAt: Long? = null, onReviewRequested: (Long) -> Unit = {},
+    practiseAgain: (List<String>) -> Unit = {}) {
     if (state.loading) { Box(Modifier.fillMaxSize(), contentAlignment = androidx.compose.ui.Alignment.Center) { CircularProgressIndicator(Modifier.semanticsLabel(stringResource(R.string.loading_practice))) }; return }
     if (state.question == null && !state.finished) {
         Page { item { EmptyState(stringResource(R.string.practice_failed), state.error?.let { stringResource(it) }.orEmpty(), stringResource(R.string.retry), retry) } }; return
     }
     if (state.finished) {
-        key("session-recap") { SessionRecapScreen(state, easyFinnish, explanation, finish, practiseAgain, streak, practiceDays) }
+        key("session-recap") { SessionRecapScreen(state, easyFinnish, explanation, finish, practiseAgain, streak, practiceDays, reviewAskedAt, onReviewRequested) }
         return
     }
     val q = requireNotNull(state.question)

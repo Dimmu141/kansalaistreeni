@@ -75,6 +75,8 @@ dependencies {
     implementation("androidx.datastore:datastore-preferences:1.2.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
     implementation("androidx.work:work-runtime:2.11.2")
+    // Google Play's in-app rating card. Talks to the Play Store app on the device; the app itself sends nothing.
+    implementation("com.google.android.play:review:2.0.2")
     implementation("com.squareup.moshi:moshi:1.15.2")
     ksp("androidx.room:room-compiler:2.8.4")
     ksp("com.squareup.moshi:moshi-kotlin-codegen:1.15.2")
