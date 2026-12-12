@@ -31,7 +31,7 @@ data class ExamProfile(
         const val UNKNOWN_ID = "unknown"
         /**
          * Practice defaults while the official format is unknown: 20 questions, multiple choice only.
-         * Migri describes the test as multiple choice (monivalintakysymyksiä, migri.fi/kansalaisuuslain-muutos-2027),
+         * Migri describes the test as multiple choice (monivalintakysymyksiä, migri.fi/tietoa-suomen-kansalaisuudesta),
          * so true/false statements stay in practice but not in the practice assessment.
          */
         val UNKNOWN = ExamProfile(UNKNOWN_ID, questionCount = 20, trueFalseShare = 0.0)

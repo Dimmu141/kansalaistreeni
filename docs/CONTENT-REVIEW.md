@@ -2,7 +2,7 @@
 
 This is a local editorial workflow for demo package v5. Original questions were checked on **6 October 2026**; the expansion and Migri status were checked on **7 October 2026**. It is not a claim that the course or wording has human publication approval.
 
-[Migri's citizenship FAQ](https://migri.fi/ukk-suomen-kansalaisuus) still says that learning material is unavailable and registration is not open. Recheck the FAQ and [the 2027 law-change page](https://migri.fi/kansalaisuuslain-muutos-2027) before making product claims about the test. The app displays a dated, explicitly offline snapshot in Study material. It does not poll or silently update this information.
+Migri's citizenship FAQ (then at migri.fi/ukk-suomen-kansalaisuus, now replaced by [Tietoa Suomen kansalaisuudesta](https://migri.fi/tietoa-suomen-kansalaisuudesta)) said at that time that learning material is unavailable and registration is not open. Recheck [Migri's citizenship page](https://migri.fi/tietoa-suomen-kansalaisuudesta) before making product claims about the test. The app displays a dated, explicitly offline snapshot in Study material. It does not poll or silently update this information.
 
 ## What was checked
 

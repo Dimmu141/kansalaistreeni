@@ -472,5 +472,5 @@
     <string name="test_info_title">دربارهٔ آزمون تابعیت</string>
     <string name="test_info_body">به گفتهٔ ادارهٔ مهاجرت فنلاند (بررسی‌شده در 10.11.2026):\n• آزمون برای افراد ۱۸ تا ۶۴ ساله‌ای است که در 1.3.2027 یا پس از آن درخواست تابعیت می‌دهند.\n• آزمون به‌صورت الکترونیکی در جلسهٔ آزمون و به زبان فنلاندی یا سوئدی برگزار می‌شود. سؤال‌های آن چندگزینه‌ای است و هزینه دارد.\n• سؤال‌ها بر پایهٔ مطالب آموزشی ادارهٔ مهاجرت است که در آغاز سال ۲۰۲۷ منتشر می‌شود.\n• دیپلم پایان دبیرستان (ylioppilastutkinto) یا مدرک دانشگاهی که در فنلاند به زبان فنلاندی یا سوئدی گرفته شده نیز این شرط را برآورده می‌کند.\nاطلاعات به‌روز را از ادارهٔ مهاجرت بررسی کنید. این برنامه رسمی نیست.</string>
     <string name="test_info_link">صفحهٔ ادارهٔ مهاجرت</string>
-    <string name="test_info_url">https://migri.fi/en/faq-finnish-citizenship</string>
+    <string name="test_info_url">https://migri.fi/en/information-on-finnish-citizenship</string>
 </resources>

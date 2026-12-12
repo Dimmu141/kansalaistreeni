@@ -51,7 +51,7 @@ Jokaisessa kysymyksessä ja oppitunnissa on linkki viralliseen lähteeseen ja ta
 • Valtioneuvosto: https://valtioneuvosto.fi
 • Ulkoministeriö: https://um.fi/frontpage
 • Eduskunta: https://www.eduskunta.fi/fi
-• Maahanmuuttovirasto, kansalaisuuden UKK: https://migri.fi/ukk-suomen-kansalaisuus
+• Maahanmuuttovirasto, tietoa Suomen kansalaisuudesta: https://migri.fi/tietoa-suomen-kansalaisuudesta
 • Tasa-arvovaltuutettu: https://tasa-arvo.fi
 • Yhdenvertaisuusvaltuutettu: https://yhdenvertaisuusvaltuutettu.fi/etusivu
 • Tasavallan presidentti: https://www.presidentti.fi
@@ -109,7 +109,7 @@ Varje fråga och lektion har en länk till en officiell källa och ett kontrolld
 • Statsrådet: https://valtioneuvosto.fi
 • Utrikesministeriet: https://um.fi/frontpage
 • Riksdagen: https://www.eduskunta.fi/sv
-• Migrationsverket, frågor om medborgarskap: https://migri.fi/ukk-suomen-kansalaisuus
+• Migrationsverket, information om finskt medborgarskap: https://migri.fi/sv/information-om-finskt-medborgarskap
 • Jämställdhetsombudsmannen: https://tasa-arvo.fi
 • Diskrimineringsombudsmannen: https://yhdenvertaisuusvaltuutettu.fi/sv/framsida
 • Republikens president: https://www.presidentti.fi
@@ -165,7 +165,7 @@ Every question and lesson links to an official source with the date it was check
 • Finnish Government: https://valtioneuvosto.fi
 • Ministry for Foreign Affairs: https://um.fi/frontpage
 • Parliament of Finland: https://www.eduskunta.fi/en
-• Finnish Immigration Service, citizenship FAQ: https://migri.fi/en/faq-finnish-citizenship
+• Finnish Immigration Service, information on Finnish citizenship: https://migri.fi/en/information-on-finnish-citizenship
 • Ombudsman for Equality: https://tasa-arvo.fi
 • Non-Discrimination Ombudsman: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • President of the Republic: https://www.presidentti.fi
@@ -218,7 +218,7 @@ These describe version 0.20 and later, which is live. Until they are added, Play
 • Правительство Финляндии: https://valtioneuvosto.fi
 • Министерство иностранных дел: https://um.fi/frontpage
 • Парламент Финляндии: https://www.eduskunta.fi/en
-• Миграционная служба, вопросы о гражданстве: https://migri.fi/en/faq-finnish-citizenship
+• Миграционная служба, сведения о гражданстве: https://migri.fi/en/information-on-finnish-citizenship
 • Омбудсмен по вопросам равноправия полов: https://tasa-arvo.fi
 • Омбудсмен по вопросам недискриминации: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • Президент Республики: https://www.presidentti.fi
@@ -263,7 +263,7 @@ These describe version 0.20 and later, which is live. Until they are added, Play
 • الحكومة الفنلندية: https://valtioneuvosto.fi
 • وزارة الخارجية: https://um.fi/frontpage
 • البرلمان الفنلندي: https://www.eduskunta.fi/en
-• دائرة الهجرة، أسئلة عن الجنسية: https://migri.fi/en/faq-finnish-citizenship
+• دائرة الهجرة، معلومات عن الجنسية: https://migri.fi/en/information-on-finnish-citizenship
 • أمين المظالم المعني بالمساواة: https://tasa-arvo.fi
 • أمين المظالم المعني بعدم التمييز: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • رئيس الجمهورية: https://www.presidentti.fi
@@ -308,7 +308,7 @@ These describe version 0.20 and later, which is live. Until they are added, Play
 • دولت فنلاند: https://valtioneuvosto.fi
 • وزارت امور خارجه: https://um.fi/frontpage
 • پارلمان فنلاند: https://www.eduskunta.fi/en
-• ادارهٔ مهاجرت، پرسش‌های مربوط به تابعیت: https://migri.fi/en/faq-finnish-citizenship
+• ادارهٔ مهاجرت، اطلاعات دربارهٔ تابعیت: https://migri.fi/en/information-on-finnish-citizenship
 • بازرس برابری: https://tasa-arvo.fi
 • بازرس عدم تبعیض: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • رئیس‌جمهور: https://www.presidentti.fi
@@ -353,7 +353,7 @@ Su'aal iyo cashar kastaa wuxuu ku xiran yahay il rasmi ah iyo taariikhda la hubi
 • Dowladda Finland: https://valtioneuvosto.fi
 • Wasaaradda Arrimaha Dibadda: https://um.fi/frontpage
 • Baarlamaanka Finland: https://www.eduskunta.fi/en
-• Adeegga Socdaalka, su'aalaha dhalashada: https://migri.fi/en/faq-finnish-citizenship
+• Adeegga Socdaalka, macluumaadka dhalashada: https://migri.fi/en/information-on-finnish-citizenship
 • Ombudsmanka Sinnaanta: https://tasa-arvo.fi
 • Ombudsmanka Takoor-la'aanta: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • Madaxweynaha Jamhuuriyadda: https://www.presidentti.fi
@@ -398,7 +398,7 @@ Had iyo jeer ka hubi macluumaadka cusub ilaha rasmiga ah. App-ku ma saadaaliyo i
 • Уряд Фінляндії: https://valtioneuvosto.fi
 • Міністерство закордонних справ: https://um.fi/frontpage
 • Парламент Фінляндії: https://www.eduskunta.fi/en
-• Міграційна служба, питання про громадянство: https://migri.fi/en/faq-finnish-citizenship
+• Міграційна служба, відомості про громадянство: https://migri.fi/en/information-on-finnish-citizenship
 • Омбудсмен з питань рівності: https://tasa-arvo.fi
 • Омбудсмен з питань недискримінації: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • Президент Республіки: https://www.presidentti.fi
@@ -443,7 +443,7 @@ Her soru ve ders, kontrol tarihiyle birlikte resmî bir kaynağa bağlantı veri
 • Finlandiya Hükümeti: https://valtioneuvosto.fi
 • Dışişleri Bakanlığı: https://um.fi/frontpage
 • Finlandiya Parlamentosu: https://www.eduskunta.fi/en
-• Göç İdaresi, vatandaşlık soruları: https://migri.fi/en/faq-finnish-citizenship
+• Göç İdaresi, vatandaşlık bilgileri: https://migri.fi/en/information-on-finnish-citizenship
 • Eşitlik Ombudsmanı: https://tasa-arvo.fi
 • Ayrımcılık Karşıtı Ombudsman: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • Cumhurbaşkanı: https://www.presidentti.fi
@@ -488,7 +488,7 @@ Güncel bilgileri her zaman resmî kaynaklardan kontrol edin. Uygulama sınavı 
 • รัฐบาลฟินแลนด์: https://valtioneuvosto.fi
 • กระทรวงการต่างประเทศ: https://um.fi/frontpage
 • รัฐสภาฟินแลนด์: https://www.eduskunta.fi/en
-• สำนักงานตรวจคนเข้าเมือง คำถามเรื่องสัญชาติ: https://migri.fi/en/faq-finnish-citizenship
+• สำนักงานตรวจคนเข้าเมือง ข้อมูลเรื่องสัญชาติ: https://migri.fi/en/information-on-finnish-citizenship
 • ผู้ตรวจการด้านความเท่าเทียม: https://tasa-arvo.fi
 • ผู้ตรวจการด้านการไม่เลือกปฏิบัติ: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • ประธานาธิบดี: https://www.presidentti.fi
@@ -535,7 +535,7 @@ Igal küsimusel ja õppetunnil on link ametlikule allikale ja kontrollimise kuup
 • Soome valitsus: https://valtioneuvosto.fi
 • Välisministeerium: https://um.fi/frontpage
 • Soome parlament: https://www.eduskunta.fi/en
-• Migratsiooniamet, kodakondsuse KKK: https://migri.fi/en/faq-finnish-citizenship
+• Migratsiooniamet, teave kodakondsuse kohta: https://migri.fi/en/information-on-finnish-citizenship
 • Soolise võrdõiguslikkuse volinik: https://tasa-arvo.fi
 • Võrdse kohtlemise volinik: https://yhdenvertaisuusvaltuutettu.fi/en/front-page
 • Vabariigi president: https://www.presidentti.fi

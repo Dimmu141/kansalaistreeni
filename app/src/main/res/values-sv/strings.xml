@@ -471,6 +471,6 @@
     <string name="home_path">Ämnesstigen</string>
     <string name="test_info_title">Om medborgarskapsprovet</string>
     <string name="test_info_body">Enligt Migrationsverket (kontrollerat 10.11.2026):\n• Provet gäller 18–64-åringar som ansöker om medborgarskap 1.3.2027 eller senare.\n• Provet görs elektroniskt vid ett provtillfälle på finska eller svenska. Det består av flervalsfrågor och är avgiftsbelagt.\n• Frågorna bygger på Migrationsverkets studiematerial, som publiceras vid årsskiftet 2026/2027.\n• Även en finsk- eller svenskspråkig studentexamen eller högskoleexamen som avlagts i Finland uppfyller villkoret.\nKontrollera aktuell information hos Migrationsverket. Den här appen är inte officiell.</string>
-    <string name="test_info_link">Migrationsverkets sida (på finska)</string>
-    <string name="test_info_url">https://migri.fi/ukk-suomen-kansalaisuus</string>
+    <string name="test_info_link">Migrationsverkets sida</string>
+    <string name="test_info_url">https://migri.fi/sv/information-om-finskt-medborgarskap</string>
 </resources>

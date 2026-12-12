@@ -59,7 +59,7 @@ internal fun ContentImportBody(state: ContentImportState, select: () -> Unit, di
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(stringResource(R.string.official_material_snapshot), style = MaterialTheme.typography.bodyMedium)
-                    SelectionContainer { Text("https://migri.fi/ukk-suomen-kansalaisuus", style = MaterialTheme.typography.bodySmall) }
+                    SelectionContainer { Text(stringResource(R.string.test_info_url), style = MaterialTheme.typography.bodySmall) }
                 }
             }
         } else {

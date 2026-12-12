@@ -148,7 +148,7 @@ Sample facts were checked against these public sources. Explanations are our sho
 - [InfoFinland: Työturvallisuus ja työsuojelu](https://infofinland.fi/fi/work-and-enterprise/during-employment/health-and-safety-at-work)
 - [InfoFinland: Kirjastot](https://infofinland.fi/fi/leisure/libraries)
 - [Suomi.fi / Hätäkeskuslaitos: Hätäilmoituksen tekeminen](https://www.suomi.fi/palvelut/hatailmoituksen-tekeminen-hatakeskuslaitos/01a571b5-3eb9-4b49-a27e-ec8427737c5b)
-- [Migri: Kansalaisuuskoetta koskevat kysymykset](https://migri.fi/ukk-suomen-kansalaisuus)
+- [Migri: Tietoa Suomen kansalaisuudesta](https://migri.fi/tietoa-suomen-kansalaisuudesta)
 
 The Swedish demo uses the corresponding Swedish source pages for [history](https://infofinland.fi/sv/information-about-finland/finnish-history), [employment](https://infofinland.fi/sv/work-and-enterprise/during-employment/employment-contract-and-terms-of-employment), [workplace safety](https://infofinland.fi/sv/work-and-enterprise/during-employment/health-and-safety-at-work), [libraries](https://infofinland.fi/sv/leisure/libraries), and [emergencies](https://www.suomi.fi/service/gor-ett-nodmeddelande-nodcentralsverket/01a571b5-3eb9-4b49-a27e-ec8427737c5b). Constitutional facts and terminology were also checked against Finlex's [Swedish original statute PDF](https://www.finlex.fi/api/assets/extra/statute-book-of-finland-pdf/swe/1999/19990074.pdf). This source check is not a full legal/editorial or language-level review; the short app explanations remain our demo paraphrases.
 
