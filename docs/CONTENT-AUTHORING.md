@@ -6,7 +6,7 @@ This is an offline import mechanism, not an editorial approval system. Valid JSO
 
 ## Package format
 
-Use `app/src/main/assets/demo-content.json` as the complete, runnable example. It is schema version 2, package version 7, with 200 Finnish and 200 Swedish questions (25 per topic per language) and a three- to five-section lesson for each of the eight topics. All of it is EDITORIAL: written for the app and checked by the assistant against the cited official pages (`docs/source-review.json`), and reviewed by a person in November 2026. Nothing in it is OFFICIAL.
+Use `app/src/main/assets/demo-content.json` as the complete, runnable example. It is schema version 2, package version 18, with 200 Finnish and 200 Swedish questions (25 per topic per language) and a three- to five-section lesson for each of the eight topics. All of it is EDITORIAL: written for the app and checked by the assistant against the cited official pages (`docs/source-review.json`), and reviewed by a person in November 2026. Nothing in it is OFFICIAL.
 
 ```json
 {
