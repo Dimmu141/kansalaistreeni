@@ -330,7 +330,7 @@ def main():
         print(f"{language.upper()} answer key: true/false keyed true {bias['true']:.0%}; longest option correct {bias['longest']:.0%}; correct/distractor length {bias['ratio']:.2f}x")
     for question_id in overdue_reviews(content):
         print(f"WARNING: editorial review date has passed for {question_id}; the app shows an overdue notice.")
-    print(f"Content review ledger passed: {len(content['questions'])} {content['status']} questions, {sum(len(set(t.get('lessons', {})) & REVIEWED_LANGUAGES) for t in content['topics'])} lesson variants, package v{content['version']}; human publication approval remains pending.")
+    print(f"Content review ledger passed: {len(content['questions'])} {content['status']} questions, {sum(len(set(t.get('lessons', {})) & REVIEWED_LANGUAGES) for t in content['topics'])} lesson variants, package v{content['version']}; Finnish and Swedish questions human-reviewed (docs/HUMAN-CONTENT-REVIEW.md).")
 
 
 if __name__ == "__main__":

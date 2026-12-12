@@ -1,8 +1,10 @@
-# Human content review — pending
+# Human content review — questions reviewed
+
+**Status (recorded 18 Nov 2026):** Dmitri Gurbanov has reviewed the Finnish and Swedish questions in package v18 (200 + 200). The material stays EDITORIAL: it is written for the app and is not official exam material. The per-pair table below is from package v5 and is kept only for history.
 
 **Review packet (Nov 2026):** `python scripts/content-review-sheet.py` writes `build/review-packets/kansalaistreeni-fi-sv-review.zip` with every Finnish question beside its Swedish twin (answer key, explanations, easy Finnish, sources) and every lesson section, plus verdict columns for facts, Finnish and Swedish. `--topic democracy` gives a smaller first batch. The table below is from package v5 and is kept for history; the packet covers the current 200 concepts.
 
-Prepared for demo package `fi-civics-demo`, version 5. No human review or publication approval has been completed by preparing this document. Keep all bundled material DEMO.
+Originally prepared for demo package `fi-civics-demo`, version 5.
 
 Use [CONTENT-REVIEW.md](CONTENT-REVIEW.md), the question and lesson fingerprints in `source-review.json`, and the actual JSON package. The ledger records assistant source checks dated 6 and 7 October 2026; it is not a substitute for independent review. Recheck the live official sources and current citizenship-test material status before writing any new coverage or exam claims.
 
