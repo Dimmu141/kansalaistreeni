@@ -25,8 +25,8 @@ android {
         applicationId = "fi.kansalaistreeni"
         minSdk = 26
         targetSdk = 36
-        versionCode = 22
-        versionName = "0.22.0"
+        versionCode = 23
+        versionName = "0.23.0"
         testInstrumentationRunner = "fi.kansalaisuuskoe.OnboardedTestRunner"
     }
     buildFeatures { compose = true; buildConfig = true }
