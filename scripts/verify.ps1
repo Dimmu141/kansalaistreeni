@@ -16,6 +16,10 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Translation review gate failed' }
     & $Python (Join-Path $PSScriptRoot 'test_content_review.py')
     if ($LASTEXITCODE -ne 0) { throw 'Content gate regression tests failed' }
+    & $Python (Join-Path $PSScriptRoot 'test_official_coverage.py')
+    if ($LASTEXITCODE -ne 0) { throw 'Official coverage tests failed' }
+    & $Python (Join-Path $PSScriptRoot 'official-coverage.py') --self-check
+    if ($LASTEXITCODE -ne 0) { throw 'Official coverage self-check failed' }
     $tasks = @(':app:testDebugUnitTest', ':app:lintDebug', ':app:lintRelease', ':app:assembleDebug', ':app:assembleRelease', ':app:bundleRelease')
     if (-not $SkipDeviceTests) { $tasks += ':app:connectedDebugAndroidTest' }
     else { Write-Warning 'Device tests explicitly skipped; runtime verification is incomplete.' }
