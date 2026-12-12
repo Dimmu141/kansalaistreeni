@@ -80,9 +80,9 @@ An already-installed reimport makes no material, metadata or progress changes, s
 
 ## Preparing a test update
 
-Copy the bundled JSON to a separate file, increase its package version to 6, and change a topic description. Keep all question payloads unchanged. The preview should show 60 unchanged questions, zero revised/new/removed questions, and 30 questions in each language. Existing progress remains after confirmation.
+Copy the bundled JSON to a separate file, increase its package version by one (18 to 19 for the current bundle), and change a topic description. Keep all question payloads unchanged. The preview should show 400 unchanged questions, zero revised/new/removed questions, and 200 questions in each language. Existing progress remains after confirmation.
 
-For a revision test, change one explanation and increase that question's revision to 2. The preview should show one revised question and 59 unchanged questions. That revised question starts unpractised; previous attempts remain in its language history.
+For a revision test, change one explanation and increase that question's revision by one. The preview should show one revised question and 399 unchanged questions. That revised question starts unpractised; previous attempts remain in its language history.
 
 These are test fixtures, not reviewed study material. Do not redistribute altered demo files as official content.
 
