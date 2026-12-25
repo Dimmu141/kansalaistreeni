@@ -2,7 +2,9 @@
 
 Migri has said it will publish the citizenship-test study material, the first test dates and registration instructions by the turn of the year 2026/2027 ([Migri, 9 Oct 2026](https://migri.fi/-/ajankohtaista-tietoa-kansalaisuuslain-muutoksesta-kansalaisuuskokeen-oppimateriaalit-julkaistaan-vuodenvaihteessa)). The University of Helsinki writes it in Finnish and Swedish, and there will be a listening version too. The first tests are expected around March 2027, and the requirement applies to applications made from 1 March 2027. Searches will peak in the weeks after publication, so the goal is a release matched to the material within days.
 
-Status on 12 Dec 2026: the material is not out. Migri's citizenship page says 70 % of the answers must be correct. The decree that sets the number of questions is being drafted ([SM029:00/2026](https://intermin.fi/hankkeet/hankesivu?tunnus=SM029%3A00%2F2026), 7 Dec 2026 – 1 Feb 2027). The draft in HE 54/2026 said 20–40 questions.
+Status on 25 Dec 2026: the material, test dates and registration are not out. Migri's citizenship page says 70 % of the answers must be correct. The fee is set: €310 per attempt and €150 for a review request, in force 1 Jan – 31 Dec 2027 ([Ministry of the Interior, 21 Dec 2026](https://valtioneuvosto.fi/-/1410869/maahanmuuttoviraston-maksuihin-muutoksia-vuonna-2027)). The decree on the test is [out for comment](https://uusi.lausuntopalvelu.fi/fi/proposals/2b5ad5e0-2294-4d42-a62d-a88f4f579313) until 19 or 20 Jan 2027 (the page gives both dates) and is planned to take effect on 1 Feb 2027 ([SM029:00/2026](https://intermin.fi/hankkeet/hankesivu?tunnus=SM029%3A00%2F2026)). The draft says 20–40 questions and at least 70 % correct, the same as the draft in HE 54/2026, and gives no time limit.
+
+When the final decree is issued: confirm the numbers, reword the question count in `scripts/build-site.py` (it is described as a draft there), and only then update `ExamProfile`.
 
 ## Day 1: read and save
 
