@@ -3,7 +3,7 @@
     python scripts/build-site.py
 
 Edit the facts here, in all three languages at once, and update CHECKED. Every
-test fact must have a Migri source in SOURCES. Run build-site-assets.py first
+test fact must have an official source (Migri or a ministry) in SOURCES. Run build-site-assets.py first
 if the Play graphics changed.
 """
 import html
@@ -16,7 +16,7 @@ BASE = "https://kansalaistreeni.vercel.app"
 PLAY = "https://play.google.com/store/apps/details?id=fi.kansalaistreeni"
 GITHUB = "https://github.com/Dimmu141/kansalaistreeni"
 EMAIL = "dmitry.gurbanov@protonmail.com"
-CHECKED = {"fi": "12.12.2026", "sv": "12.12.2026", "en": "12 December 2026"}
+CHECKED = {"fi": "25.12.2026", "sv": "25.12.2026", "en": "25 December 2026"}
 PAGES = {"fi": ("index.html", "/"), "sv": ("sv.html", "/sv"), "en": ("en.html", "/en")}
 LANG_NAMES = {"fi": "Suomi", "sv": "Svenska", "en": "English"}
 SUPPORT_LANGUAGES = ["English", "Русский", "العربية", "فارسی", "Soomaali", "Українська", "Türkçe", "ไทย", "Eesti"]
@@ -24,17 +24,27 @@ SUPPORT_LANGUAGES = ["English", "Русский", "العربية", "فارسی"
 MIGRI_FI = "https://migri.fi/tietoa-suomen-kansalaisuudesta"
 MIGRI_SV = "https://migri.fi/sv/information-om-finskt-medborgarskap"
 MIGRI_EN = "https://migri.fi/en/information-on-finnish-citizenship"
+# The fee is set for 2027 only (SM/2026/107, in force 1 Jan - 31 Dec 2027). The question count is from
+# the draft decree out for comment until January 2027; reword it when the final decree is issued.
+FEE = "https://valtioneuvosto.fi/%s-/1410869/%s"
+DRAFT = "https://uusi.lausuntopalvelu.fi/%s/proposals/2b5ad5e0-2294-4d42-a62d-a88f4f579313"
 # Migri relaunched its website in December 2026; the old FAQ URLs (ukk-suomen-kansalaisuus,
 # en/faq-finnish-citizenship) now return 404. Only the Finnish page states the 70 % pass mark.
 SOURCES = {
     "fi": [("Maahanmuuttovirasto: Tietoa Suomen kansalaisuudesta", MIGRI_FI),
-           ("Maahanmuuttovirasto: asiakastiedote 9.10.2026", "https://migri.fi/-/ajankohtaista-tietoa-kansalaisuuslain-muutoksesta-kansalaisuuskokeen-oppimateriaalit-julkaistaan-vuodenvaihteessa")],
+           ("Maahanmuuttovirasto: asiakastiedote 9.10.2026", "https://migri.fi/-/ajankohtaista-tietoa-kansalaisuuslain-muutoksesta-kansalaisuuskokeen-oppimateriaalit-julkaistaan-vuodenvaihteessa"),
+           ("Sisäministeriö: Maahanmuuttoviraston maksut 2027 (21.12.2026)", FEE % ("", "maahanmuuttoviraston-maksuihin-muutoksia-vuonna-2027")),
+           ("Sisäministeriö: asetusluonnos kansalaisuuskokeesta, lausuntopyyntö", DRAFT % "fi")],
     "sv": [("Migrationsverket: Information om finskt medborgarskap", MIGRI_SV),
            ("Migrationsverket: Medborgarskapslagen ändras 1.1.2027 (17.6.2026)", "https://migri.fi/sv/-/medborgarskapslagen-andras-1.1.2027-finland-infor-ett-medborgarskapsprov"),
-           ("Gränsen 70 %: Migrationsverkets sida på finska", MIGRI_FI)],
+           ("Gränsen 70 %: Migrationsverkets sida på finska", MIGRI_FI),
+           ("Inrikesministeriet: Migrationsverkets avgifter 2027 (21.12.2026)", FEE % ("sv/", "migrationsverkets-avgifter-andras-2027")),
+           ("Inrikesministeriet: utkast till förordning om medborgarskapsprov, begäran om utlåtande", DRAFT % "sv")],
     "en": [("Finnish Immigration Service: Information on Finnish citizenship", MIGRI_EN),
            ("Finnish Immigration Service: customer bulletin, 9 October 2026", "https://migri.fi/en/-/up-to-date-information-on-amendments-to-citizenship-act-learning-material-for-citizenship-test-to-be-published-at-turn-of-the-year"),
-           ("The 70 % pass mark: Migri's page in Finnish", MIGRI_FI)],
+           ("The 70 % pass mark: Migri's page in Finnish", MIGRI_FI),
+           ("Ministry of the Interior: Finnish Immigration Service fees in 2027 (21 December 2026)", FEE % ("en/", "fees-charged-by-the-finnish-immigration-service-to-change-in-2027")),
+           ("Ministry of the Interior: draft decree on the citizenship test, request for comments (in Finnish)", DRAFT % "en")],
 }
 
 T = {
@@ -66,13 +76,13 @@ T = {
         "langs_p": "Kysymykset ovat aina suomeksi tai ruotsiksi, kuten kokeessa. Selitykset, sanat ja valikot voit lukea myös näillä kielillä:",
         "langs_note": "Englanninkieliset selitykset on kirjoitettu sovellusta varten ja venäjänkieliset on tarkistanut ihminen. Muut ovat konekäännöksiä, ja sovellus kertoo sen.",
         "facts_h": "Mitä kansalaisuuskokeesta tiedetään",
-        "checked": "Maahanmuuttoviraston mukaan, tarkistettu {date}. Tarkista ajantasainen tieto aina Maahanmuuttovirastolta.",
+        "checked": "Maahanmuuttoviraston ja sisäministeriön mukaan, tarkistettu {date}. Tarkista ajantasainen tieto aina Maahanmuuttovirastolta.",
         "facts": [
             ("Kenen pitää tehdä koe", "18–64-vuotiaiden, jotka hakevat Suomen kansalaisuutta hakemuksella 1.3.2027 tai myöhemmin. Suomessa suoritettu suomen- tai ruotsinkielinen ylioppilastutkinto tai korkeakoulututkinto käy kokeen sijaan."),
             ("Millainen koe on", "Monivalintakoe tietokoneella koetilaisuudessa, suomeksi tai ruotsiksi. Hyväksyttyyn suoritukseen tarvitaan 70 % oikeita vastauksia. Hyväksytty tulos ei vanhene."),
             ("Missä ja milloin", "Kokeita järjestetään 6–10 kertaa vuodessa, ensimmäiset keväällä 2027. Vuonna 2027 koepaikkakunnat ovat pääkaupunkiseutu, Tampere, Turku, Oulu, Kuopio, Vaasa ja Rovaniemi."),
             ("Oppimateriaali", "Helsingin yliopisto laatii kokeen oppimateriaalin ja kysymykset. Maahanmuuttovirasto julkaisee materiaalin, koepäivät ja ilmoittautumisohjeet viimeistään vuodenvaihteessa 2026/2027.|Ei vielä julkaistu"),
-            ("Hinta ja kysymysmäärä", "Koe on maksullinen. Hintaa ja kysymysten määrää ei ole vielä julkaistu."),
+            ("Hinta ja kysymysmäärä", "Koe maksaa 310 euroa vuonna 2027, ja jokainen suorituskerta on maksullinen. Asetusluonnoksen mukaan kokeessa on 20–40 kysymystä. Määrä vahvistuu, kun lopullinen asetus annetaan."),
         ],
         "update": "Sovellus päivitetään virallisen oppimateriaalin mukaiseksi, kun materiaali julkaistaan.",
         "sources": "Lähteet",
@@ -110,13 +120,13 @@ T = {
         "langs_p": "Frågorna är alltid på svenska eller finska, precis som i provet. Förklaringar, ord och menyer kan du läsa även på de här språken:",
         "langs_note": "De engelska förklaringarna är skrivna för appen och de ryska är granskade av en människa. De andra är maskinöversättningar, och appen säger det.",
         "facts_h": "Det här vet man om medborgarskapsprovet",
-        "checked": "Enligt Migrationsverket, kontrollerat {date}. Kontrollera alltid aktuell information hos Migrationsverket.",
+        "checked": "Enligt Migrationsverket och inrikesministeriet, kontrollerat {date}. Kontrollera alltid aktuell information hos Migrationsverket.",
         "facts": [
             ("Vem ska göra provet", "Personer i åldern 18–64 som ansöker om finskt medborgarskap genom ansökan 1.3.2027 eller senare. En finsk- eller svenskspråkig studentexamen eller högskoleexamen som avlagts i Finland räcker i stället för provet."),
             ("Hur provet ser ut", "Ett flervalsprov på dator vid ett provtillfälle, på finska eller svenska. För godkänt krävs 70 % rätta svar. Ett godkänt resultat gäller utan tidsgräns."),
             ("Var och när", "Prov ordnas 6–10 gånger om året, de första våren 2027. År 2027 ordnas prov i huvudstadsregionen, Tammerfors, Åbo, Uleåborg, Kuopio, Vasa och Rovaniemi."),
             ("Läromedel", "Helsingfors universitet skriver provets läromedel och frågor. Migrationsverket publicerar läromedlet, provdagarna och anvisningar om anmälan senast vid årsskiftet 2026/2027.|Inte publicerat än"),
-            ("Avgift och antal frågor", "Provet är avgiftsbelagt. Avgiften och antalet frågor har inte publicerats än."),
+            ("Avgift och antal frågor", "Provet kostar 310 euro år 2027, och varje försök är avgiftsbelagt. Enligt ett utkast till förordning har provet 20–40 frågor. Antalet bekräftas när den slutliga förordningen utfärdas."),
         ],
         "update": "Appen uppdateras enligt det officiella läromedlet när det har publicerats.",
         "sources": "Källor",
@@ -154,13 +164,13 @@ T = {
         "langs_p": "Questions are always in Finnish or Swedish, as in the test. You can read the explanations, key words and menus in these languages too:",
         "langs_note": "The English explanations are written for the app and the Russian ones are checked by a person. The others are machine translations, and the app says so.",
         "facts_h": "What is known about the citizenship test",
-        "checked": "According to the Finnish Immigration Service, checked {date}. Always check the current information with Migri.",
+        "checked": "According to the Finnish Immigration Service (Migri) and the Ministry of the Interior, checked {date}. Always check the current information with Migri.",
         "facts": [
             ("Who must take it", "People aged 18–64 who apply for Finnish citizenship by application on or after 1 March 2027. A Finnish- or Swedish-language matriculation examination or higher education degree completed in Finland counts instead of the test."),
             ("What the test is like", "A multiple-choice test on a computer at a test session, in Finnish or Swedish. You need 70 % correct answers to pass. A pass does not expire."),
             ("Where and when", "Tests are held 6–10 times a year, the first in spring 2027. In 2027 they are held in the Helsinki capital region, Tampere, Turku, Oulu, Kuopio, Vaasa and Rovaniemi."),
             ("Study material", "The University of Helsinki writes the study material and the questions. Migri will publish the material, the test dates and how to register by the turn of the year 2026/2027 at the latest.|Not published yet"),
-            ("Fee and number of questions", "The test has a fee. The amount and the number of questions have not been published yet."),
+            ("Fee and number of questions", "The test costs €310 in 2027, and you pay for each attempt. Under a draft decree, the test has 20–40 questions. The number will be confirmed when the final decree is issued."),
         ],
         "update": "The app will be updated to match the official study material once it is published.",
         "sources": "Sources",
